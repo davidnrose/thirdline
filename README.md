@@ -16,9 +16,7 @@ Below is a list of directories in the repo and links to the corresponding newsle
 
 | Directory | Newsletter edition |
 | ---- | ---- |
-| 1_reconcile | reconcile link |
-| 2_chi | chi 2 link | 
-| 3_bayes | bayes link | 
+| 2_chi | [How auditors can use Chi-Squared tests to identify at-risk populations: an example from healthcare](https://thirdline.substack.com/p/how-auditors-can-use-chi-squared) | 
 
 ### Contact
 
