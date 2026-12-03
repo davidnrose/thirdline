@@ -85,6 +85,7 @@ from scipy.stats import beta
 
 def plot_beta_threshold(
     result,
+    threshold,
     num_points: int = 500,
 ) -> go.Figure:
     """Plot a Beta distribution PDF with a shaded tail above a threshold
@@ -93,9 +94,9 @@ def plot_beta_threshold(
 
     # unpack the result
     alpha = result["posterior"][0]
-    beta_param = result["posterior"]
-
-
+    beta_param = result["posterior"][1]
+    lower_ci = result["p_ci"][0]
+    upper_ci = result["p_ci"][1]
 
 
     if alpha <= 0 or beta_param <= 0:
@@ -177,3 +178,7 @@ def plot_beta_threshold(
     )
 
     return fig
+
+
+fig = plot_beta_threshold(result, threshold)
+st.plotly_chart(fig)
