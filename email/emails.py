@@ -100,6 +100,7 @@ def generate_emails_from_df(df, output_dir="data"):
         msg.save(filepath)
 
 #------------------------------------------------------------------------------------------#
+# following functions generate the metadata, from which emails can be created
 
 # generate all weekdays
 def generate_weekdays(start_date, end_date):
@@ -119,93 +120,100 @@ period_start = "2025-01-01"
 period_end = "2025-12-31"
 email_dates = generate_weekdays(period_start, period_end)
 
-# read in users file
-users = pd.read_csv("users.csv")
-# filter for approvers
-approvers = users.query("is_approver == 1").copy()
-# unpack to list
-approver_names = approvers["name"].to_list()
-approver_emails = approvers["email"].to_list()
+def create_email_data(start_date, end_date): 
 
-# select recipient names and emails
-to_1 = []
-to_1_email = []
-to_2 = []
-to_2_email = []
-for i in range(len(email_dates)):
-    idx = random.randint(0, len(approvers) - 1)
-    to_1.append(approver_names[idx])
-    to_1_email.append(approver_emails[idx])
+    # generate the email dates
+    email_dates = generate_weekdays(start_date=start_date, end_date=end_date)
 
-    idx2 = random.randint(0, len(approvers) - 1)
-    while idx2 == idx:
+    # read in users file
+    try: 
+        users = pd.read_csv("users.csv")
+    except:
+        raise Exception("No file called user.csv!")
+
+    # filter for approvers
+    approvers = users.query("is_approver == 1").copy()
+    # unpack to list
+    approver_names = approvers["name"].to_list()
+    approver_emails = approvers["email"].to_list()
+
+    # select recipient names and emails
+    to_1 = []
+    to_1_email = []
+    to_2 = []
+    to_2_email = []
+    for i in range(len(email_dates)):
+        idx = random.randint(0, len(approvers) - 1)
+        to_1.append(approver_names[idx])
+        to_1_email.append(approver_emails[idx])
+
         idx2 = random.randint(0, len(approvers) - 1)
-    to_2.append(approver_names[idx2])
-    to_2_email.append(approver_emails[idx2])
+        while idx2 == idx:
+            idx2 = random.randint(0, len(approvers) - 1)
+        to_2.append(approver_names[idx2])
+        to_2_email.append(approver_emails[idx2])
 
 
-# select sender names and emails
-non_approvers = users.query("is_approver == 0").copy()
-non_approver_name = non_approvers["name"].to_list()
-non_approver_email = non_approvers["email"].to_list()
-sender = []
-sender_email = []
-for i in range(len(email_dates)):
-    idx = random.randint(0, len(non_approvers) - 1)
-    sender.append(non_approver_name[idx])
-    sender_email.append(non_approver_email[idx])
+    # select sender names and emails
+    non_approvers = users.query("is_approver == 0").copy()
+    non_approver_name = non_approvers["name"].to_list()
+    non_approver_email = non_approvers["email"].to_list()
+    sender = []
+    sender_email = []
+    for i in range(len(email_dates)):
+        idx = random.randint(0, len(non_approvers) - 1)
+        sender.append(non_approver_name[idx])
+        sender_email.append(non_approver_email[idx])
 
-# subjects
-subject_lines = [
-    "Daily Blotter Approval",
-    "Request to approve Daily Blotter",
-    "Please Approve",
-    "For your approval",
-    "Approval required",
-    "Blotter Approval"
-]
+    # subjects
+    subject_lines = [
+        "Daily Blotter Approval",
+        "Request to approve Daily Blotter",
+        "Please Approve",
+        "For your approval",
+        "Approval required",
+        "Blotter Approval"
+    ]
 
-# body
-body_lines = [
-    "Please see attached for your approval",
-    "Hi, \nI've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.\nMany thanks.",
-    "For approval"
-]
+    # body
+    body_lines = [
+        "Please see attached for your approval",
+        "Hi, \nI've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.\nMany thanks.",
+        "For approval"
+    ]
 
-subject = []
-body = []
-for i in range(len(email_dates)):
-    subject.append(random.choice(subject_lines))
-    body.append(random.choice(body_lines))
+    subject = []
+    body = []
+    for i in range(len(email_dates)):
+        subject.append(random.choice(subject_lines))
+        body.append(random.choice(body_lines))
 
-# compile into dataframe and write out to inspect
-columns = ["From", "From Email", "Date", "To 1", "To 1 Email", "To 2", "To 2 Email", "Subject", "Body"]
-df = pd.DataFrame(list(zip(sender, sender_email, email_dates, to_1, to_1_email, to_2, to_2_email, subject, body)), columns=columns)
+    # compile into dataframe and write out to inspect
+    columns = ["From", "From Email", "Date", "To 1", "To 1 Email", "To 2", "To 2 Email", "Subject", "Body"]
+    df = pd.DataFrame(list(zip(sender, sender_email, email_dates, to_1, to_1_email, to_2, to_2_email, subject, body)), columns=columns)
+
+    return df
 
 
-# insert the exceptions
-# missing emails
-# missing approver
-# late requests
+def insert_exceptions(
+        df,
+        n_missing_emails=3,
+        n_missing_approver_2=5,
+        n_late_requests=25,
+):
+    
+    df_test = df.sample(n=(len(df) - n_missing_emails), random_state=1995).copy()
+    df_no_approver_2 = df_test.sample(n=n_missing_approver_2, random_state=1995).index
+    df_test.loc[df_no_approver_2, "To 2"] = ""
+    df_test.loc[df_no_approver_2, "To 2 Email"] = ""
 
-n_missing_emails = 3
-n_missing_approver_2 = 5
+    # inject late requests
+    n_late_requests = 25
+    df_late = df_test.sample(n=n_late_requests, random_state=1995).index
+    df_test.loc[df_late, "Date"] = df["Date"] + pd.to_timedelta(90, unit="m")
 
-df_test = df.sample(n=(len(df) - n_missing_emails), random_state=1995).copy()
-df_no_approver_2 = df_test.sample(n=n_missing_approver_2, random_state=1995).index
-df_test.loc[df_no_approver_2, "To 2"] = ""
-df_test.loc[df_no_approver_2, "To 2 Email"] = ""
+    # create datetimes for the replies
+    df_test["Approval 1 Date"] = df_test["Date"] + pd.to_timedelta(np.random.randint(1, 3601, size=len(df_test)), unit="s")
+    df_test["Approval 2 Date"] = df_test["Approval 1 Date"] + pd.to_timedelta(np.random.randint(1, 3601, size=len(df_test)), unit="s")
 
-# inject late requests
-n_late_requests = 25
-df_late = df_test.sample(n=n_late_requests, random_state=1995).index
-df_test.loc[df_late, "Date"] = df["Date"] + pd.to_timedelta(90, unit="m")
-
-# create datetimes for the replies
-df_test["Approval 1 Date"] = df_test["Date"] + pd.to_timedelta(np.random.randint(1, 3601, size=len(df_test)), unit="s")
-df_test["Approval 2 Date"] = df_test["Approval 1 Date"] + pd.to_timedelta(np.random.randint(1, 3601, size=len(df_test)), unit="s")
-
-df_test.to_csv("emails_exceptions.csv", index=False)
-
-# generate the email files
-generate_emails_from_df(df_test)
+    return df_test
