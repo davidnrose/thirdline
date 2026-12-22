@@ -13,7 +13,6 @@ config = {
     "n_customers": 2_000,
     "terms": 0.27,
     "bad_debt": 0.1, 
-
 }
 
 
@@ -105,6 +104,13 @@ class Data:
                 transaction_records.append(transaction)
 
         df = pd.DataFrame(transaction_records)
+
+        # approve all transactions with payment code 1
+        df = df.merge(self.companies[["org_id", "payment_terms_code"]].drop_duplicates(), on="org_id", how="inner")
+        df["is_approved"] = np.where(
+            df["payment_terms_code"] == 1, 1, df["is_approved"]
+        )
+        df = df.drop(columns="payment_terms_code")
 
         self.transactions = df
 
