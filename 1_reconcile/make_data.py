@@ -7,19 +7,8 @@ from dateutil.relativedelta import relativedelta
 
 
 
-config = {
-    "start_date": date(2025, 1, 1),
-    "end_date": date(2025, 7, 1),
-    "n_customers": 2_000,
-    "terms": 0.27,
-    "bad_debt": 0.1, 
-}
 
-
-# functions
-# generate customer
-# generate transactions
-
+# class to generate fake data for the scenario
 class Data: 
     def __init__(self, faker):
         self.faker = faker
