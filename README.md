@@ -16,6 +16,7 @@ Below is a list of directories in the repo and links to the corresponding newsle
 
 | Directory | Newsletter edition |
 | ---- | ---- |
+| 1_reconcile | [Reconciliation: a practical guide](https://thirdline.substack.com/p/reconciliation-a-practical-guide) |
 | 2_chi | [How auditors can use Chi-Squared tests to identify at-risk populations: an example from healthcare](https://thirdline.substack.com/p/how-auditors-can-use-chi-squared) | 
 
 ### Contact
