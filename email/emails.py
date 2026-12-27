@@ -199,16 +199,44 @@ def insert_exceptions(
         df,
         n_missing_emails=3,
         n_missing_approver_2=5,
+        n_non_approver=13,
         n_late_requests=25,
+
 ):
-    
+
+    # delete some of the emails
     df_test = df.sample(n=(len(df) - n_missing_emails), random_state=1995).copy()
+
+    # delete approver 2 for some of the emails
     df_no_approver_2 = df_test.sample(n=n_missing_approver_2, random_state=1995).index
     df_test.loc[df_no_approver_2, "To 2"] = ""
     df_test.loc[df_no_approver_2, "To 2 Email"] = ""
 
+    # insert wrong approver for n chains
+    df_non_approver = df_test[~df_test.index.isin(df_no_approver_2)].copy()
+    df_non_approver = df_non_approver.sample(n=n_non_approver, random_state=1995).index
+
+    # read in users file
+    try: 
+        users = pd.read_csv("users.csv")
+    except:
+        raise Exception("No file called user.csv!")
+
+    # get non-approvers
+    non_approvers = users.query("is_approver == 0").copy()
+
+    # assign non-approver to the sampled records
+    for i in range(n_non_approver):
+        k = random.randint(0,1)
+        if k == 0:
+            df_test.loc[i, "To 1"] = non_approvers.sample(n=1, random_state=1995).reset_index()["name"][0]
+            df_test.loc[i, "To 1 Email"] = non_approvers.sample(n=1, random_state=1995).reset_index()["email"][0]
+        else: 
+            df_test.loc[i, "To 2"] = non_approvers.sample(n=1, random_state=1995).reset_index()["name"][0]
+            df_test.loc[i, "To 2 Email"] = non_approvers.sample(n=1, random_state=1995).reset_index()["email"][0]
+
+
     # inject late requests
-    n_late_requests = 25
     df_late = df_test.sample(n=n_late_requests, random_state=1995).index
     df_test.loc[df_late, "Date"] = df["Date"] + pd.to_timedelta(90, unit="m")
 
