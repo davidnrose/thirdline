@@ -225,16 +225,12 @@ def insert_exceptions(
     # get non-approvers
     non_approvers = users.query("is_approver == 0").copy()
 
-    # assign non-approver to the sampled records
-    for i in range(n_non_approver):
-        k = random.randint(0,1)
-        if k == 0:
-            df_test.loc[i, "To 1"] = non_approvers.sample(n=1, random_state=1995).reset_index()["name"][0]
-            df_test.loc[i, "To 1 Email"] = non_approvers.sample(n=1, random_state=1995).reset_index()["email"][0]
-        else: 
-            df_test.loc[i, "To 2"] = non_approvers.sample(n=1, random_state=1995).reset_index()["name"][0]
-            df_test.loc[i, "To 2 Email"] = non_approvers.sample(n=1, random_state=1995).reset_index()["email"][0]
+    # sample non approvers
+    non_approver_name = list(non_approvers.sample(n=n_non_approver, replace=True, random_state=1995)["name"])
+    non_approver_email = list(non_approvers.sample(n=n_non_approver, replace=True, random_state=1995)["email"])
 
+    df_test.loc[df_non_approver, "To 1"] = non_approver_name
+    df_test.loc[df_non_approver, "To 1 Email"] = non_approver_email
 
     # inject late requests
     df_late = df_test.sample(n=n_late_requests, random_state=1995).index
