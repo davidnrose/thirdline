@@ -13,15 +13,15 @@ from aspose.email_foss.msg import MapiMessage, PropertyId
 # function to create email header as text, which can be appended into the body of the main email object
 def create_request_email(headers):
 
-    text_email = f'''From: {headers["From"]} <{headers["From Email"]}>
-Sent: {headers["Date"]}
+    text_email = f'''Sender: {headers["From"]} <{headers["From Email"]}>
+Sent on: {headers["Date"]}
 To: {headers["To 1"]} <{headers["To 1 Email"]}>'''
 
     if headers["To 2"] != "":
         text_email += f'''; {headers["To 2"]} <{headers["To 2 Email"]}>'''
 
     text_email += f'''
-Subject: {headers["Subject"]}\n
+\nSubject: {headers["Subject"]}\n
 {headers["Body"]}
     '''
 
@@ -30,14 +30,15 @@ Subject: {headers["Subject"]}\n
 
 def create_first_approval(headers):
 
-    text_email = f'''From: {headers["To 1"]} <{headers["To 1 Email"]}>
-Sent: {headers["Approval 1 Date"]}
+    text_email = f'''
+Sender: {headers["To 1"]} <{headers["To 1 Email"]}>
+Sent on: {headers["Approval 1 Date"]}
 To: {headers["From"]} <{headers["From Email"]}>'''
 
     if headers["To 2"] != "":
         text_email += f'''; {headers["To 2"]} <{headers["To 2 Email"]}>'''
 
-    text_email += f'''Subject: Re: {headers["Subject"]}
+    text_email += f'''\nSubject: Re: {headers["Subject"]}
 \nApproved
 '''
 
