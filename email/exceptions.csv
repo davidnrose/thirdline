@@ -1,0 +1,898 @@
+From,From Email,Date,To 1,To 1 Email,To 2,To 2 Email,Subject,Body,Approval 1 Date,Approval 2 Date
+James Cook,james.cook@company.co.uk,2025-05-19 09:37:53.750103+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-19 10:24:59.750103+01:00,2025-05-19 10:45:49.750103+01:00
+Sophie Price,sophie.price@company.co.uk,2025-04-09 10:05:11.852534+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-09 10:37:17.852534+01:00,2025-04-09 11:32:40.852534+01:00
+Sophie Price,sophie.price@company.co.uk,2026-12-25 08:31:06.893748+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,Please see attached for your approval,2026-12-25 08:52:43.893748+00:00,2026-12-25 09:46:46.893748+00:00
+Mia Collins,mia.collins@company.co.uk,2025-03-07 08:29:10.093015+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-07 08:50:26.093015+00:00,2025-03-07 09:43:04.093015+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-03-27 09:23:51.154330+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-27 09:28:56.154330+00:00,2026-03-27 10:17:35.154330+00:00
+Abigail Spencer,abigail.spencer@company.co.uk,2025-02-11 09:10:52.413962+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-11 09:44:53.413962+00:00,2025-02-11 10:34:02.413962+00:00
+Lucy Webb,lucy.webb@company.co.uk,2025-12-03 09:53:41.549173+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2025-12-03 09:54:15.549173+00:00,2025-12-03 10:03:00.549173+00:00
+Lucas Howard,lucas.howard@company.co.uk,2025-01-02 08:28:36.605294+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-02 08:32:49.605294+00:00,2025-01-02 08:34:43.605294+00:00
+James Cook,james.cook@company.co.uk,2025-08-11 09:39:44.058217+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2025-08-11 09:55:24.058217+01:00,2025-08-11 10:15:57.058217+01:00
+Phoebe Murray,phoebe.murray@company.co.uk,2026-12-04 08:17:55.312375+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,For approval,2026-12-04 09:10:56.312375+00:00,2026-12-04 09:48:06.312375+00:00
+Mia Collins,mia.collins@company.co.uk,2025-10-29 09:05:52.149695+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,Please see attached for your approval,2025-10-29 09:35:08.149695+00:00,2025-10-29 10:28:20.149695+00:00
+Thomas Bell,thomas.bell@company.co.uk,2025-04-16 09:42:37.235743+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-16 10:22:52.235743+01:00,2025-04-16 11:01:13.235743+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2025-09-12 09:53:28.950051+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,Please see attached for your approval,2025-09-12 10:12:04.950051+01:00,2025-09-12 10:42:23.950051+01:00
+Sophie Price,sophie.price@company.co.uk,2026-05-14 08:34:56.335052+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-05-14 08:37:43.335052+01:00,2026-05-14 09:06:01.335052+01:00
+Lily Richardson,lily.richardson@company.co.uk,2026-04-29 09:54:25.355613+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,Please see attached for your approval,2026-04-29 10:00:32.355613+01:00,2026-04-29 10:00:42.355613+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2026-01-01 08:14:55.339565+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,For approval,2026-01-01 08:36:06.339565+00:00,2026-01-01 09:07:31.339565+00:00
+Evie Gray,evie.gray@company.co.uk,2025-12-19 09:53:12.180443+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2025-12-19 10:17:04.180443+00:00,2025-12-19 10:41:21.180443+00:00
+Millie Henderson,millie.henderson@company.co.uk,2026-04-15 08:46:24.539057+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2026-04-15 09:31:02.539057+01:00,2026-04-15 10:20:30.539057+01:00
+Lucas Howard,lucas.howard@company.co.uk,2026-12-11 08:43:28.433449+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2026-12-11 09:37:17.433449+00:00,2026-12-11 09:39:56.433449+00:00
+Lucas Howard,lucas.howard@company.co.uk,2025-10-01 08:30:41.327957+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2025-10-01 08:34:00.327957+01:00,2025-10-01 09:02:19.327957+01:00
+Florence Barnes,florence.barnes@company.co.uk,2026-10-19 08:10:52.337756+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-10-19 08:39:19.337756+01:00,2026-10-19 09:09:45.337756+01:00
+Jack Parker,jack.parker@company.co.uk,2025-06-03 09:11:02.057107+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-03 10:04:24.057107+01:00,2025-06-03 10:57:23.057107+01:00
+Ava Hughes,ava.hughes@company.co.uk,2025-03-21 09:54:57.951232+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-03-21 10:52:11.951232+00:00,2025-03-21 11:42:52.951232+00:00
+Theo Jameson,theo.jameson@company.co.uk,2025-07-24 08:44:39.264740+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-24 09:33:10.264740+01:00,2025-07-24 10:20:45.264740+01:00
+Freya Bailey,freya.bailey@company.co.uk,2026-08-20 09:06:46.747979+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,Please see attached for your approval,2026-08-20 09:26:16.747979+01:00,2026-08-20 09:48:45.747979+01:00
+Molly Warren,molly.warren@company.co.uk,2025-10-24 09:25:27.330682+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,For approval,2025-10-24 09:38:12.330682+01:00,2025-10-24 10:04:02.330682+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-08-08 09:34:33.884430+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2025-08-08 09:44:22.884430+01:00,2025-08-08 10:12:48.884430+01:00
+Lucy Webb,lucy.webb@company.co.uk,2025-06-10 08:29:47.226242+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,Please see attached for your approval,2025-06-10 09:11:21.226242+01:00,2025-06-10 09:40:34.226242+01:00
+Jessica Hart,jessica.hart@company.co.uk,2026-07-08 08:16:03.932547+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-08 08:33:44.932547+01:00,2026-07-08 09:30:12.932547+01:00
+Millie Henderson,millie.henderson@company.co.uk,2026-03-18 10:17:48.483856+00:00,Freya Bailey,freya.bailey@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,Please see attached for your approval,2026-03-18 10:56:06.483856+00:00,2026-03-18 11:38:39.483856+00:00
+Ella Brooks,ella.brooks@company.co.uk,2026-04-10 08:57:39.199503+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-04-10 09:02:26.199503+01:00,2026-04-10 09:46:54.199503+01:00
+Oscar Ward,oscar.ward@company.co.uk,2026-02-12 08:34:47.918734+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2026-02-12 08:42:43.918734+00:00,2026-02-12 09:39:57.918734+00:00
+Grace Morgan,grace.morgan@company.co.uk,2025-10-28 09:20:58.551540+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,Please see attached for your approval,2025-10-28 10:08:53.551540+00:00,2025-10-28 10:23:58.551540+00:00
+Poppy Russell,poppy.russell@company.co.uk,2025-01-21 08:53:52.012162+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-21 09:20:59.012162+00:00,2025-01-21 10:09:57.012162+00:00
+Isaac Holmes,isaac.holmes@company.co.uk,2025-02-28 08:17:16.757448+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2025-02-28 08:18:50.757448+00:00,2025-02-28 08:19:59.757448+00:00
+Chloe Carter,chloe.carter@company.co.uk,2026-12-09 09:22:32.019592+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-09 10:01:52.019592+00:00,2026-12-09 10:08:43.019592+00:00
+Evie Gray,evie.gray@company.co.uk,2025-05-05 09:01:27.662339+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,Please see attached for your approval,2025-05-05 09:53:27.662339+01:00,2025-05-05 10:42:23.662339+01:00
+Poppy Russell,poppy.russell@company.co.uk,2026-03-03 09:35:20.750037+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-03 10:30:46.750037+00:00,2026-03-03 10:32:21.750037+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-09-22 08:44:40.768955+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-22 09:38:57.768955+01:00,2026-09-22 10:35:35.768955+01:00
+Lucas Howard,lucas.howard@company.co.uk,2026-03-04 08:14:36.851265+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-04 08:34:22.851265+00:00,2026-03-04 09:01:09.851265+00:00
+Noah Edwards,noah.edwards@company.co.uk,2025-11-27 09:50:22.883843+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2025-11-27 10:28:02.883843+00:00,2025-11-27 11:15:19.883843+00:00
+Ethan Long,ethan.long@company.co.uk,2026-04-17 08:10:41.487896+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-17 08:48:41.487896+01:00,2026-04-17 08:50:29.487896+01:00
+Evie Gray,evie.gray@company.co.uk,2025-02-17 08:50:46.206326+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-17 09:01:41.206326+00:00,2025-02-17 09:05:24.206326+00:00
+Emily Wood,emily.wood@company.co.uk,2026-03-20 09:23:39.668884+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-20 09:56:52.668884+00:00,2026-03-20 09:59:37.668884+00:00
+Lily Richardson,lily.richardson@company.co.uk,2026-05-01 09:09:46.638040+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,Please see attached for your approval,2026-05-01 10:09:33.638040+01:00,2026-05-01 10:27:03.638040+01:00
+William Phillips,william.phillips@company.co.uk,2026-10-09 09:38:23.786645+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-10-09 10:31:25.786645+01:00,2026-10-09 11:07:18.786645+01:00
+Jack Parker,jack.parker@company.co.uk,2025-12-12 09:40:36.787443+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-12 10:08:26.787443+00:00,2025-12-12 10:18:08.787443+00:00
+Freya Bailey,freya.bailey@company.co.uk,2026-06-09 10:17:49.054339+01:00,Harry Turner,harry.turner@company.co.uk,,,Please Approve,Please see attached for your approval,2026-06-09 11:15:34.054339+01:00,2026-06-09 12:12:27.054339+01:00
+Zoe Stevens,zoe.stevens@company.co.uk,2025-03-25 09:53:22.178682+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-25 10:30:36.178682+00:00,2025-03-25 11:01:49.178682+00:00
+Jack Parker,jack.parker@company.co.uk,2025-09-24 08:15:23.036038+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,Please see attached for your approval,2025-09-24 08:45:26.036038+01:00,2025-09-24 09:18:44.036038+01:00
+Alice Powell,alice.powell@company.co.uk,2025-12-29 08:49:40.036496+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,Please see attached for your approval,2025-12-29 09:43:49.036496+00:00,2025-12-29 10:15:23.036496+00:00
+Sophie Price,sophie.price@company.co.uk,2026-09-28 08:17:17.936558+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2026-09-28 09:05:19.936558+01:00,2026-09-28 10:02:00.936558+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2026-02-02 08:49:46.491959+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-02 09:22:24.491959+00:00,2026-02-02 09:37:30.491959+00:00
+Mia Collins,mia.collins@company.co.uk,2025-11-06 08:38:19.279164+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,Please see attached for your approval,2025-11-06 08:38:24.279164+00:00,2025-11-06 08:48:38.279164+00:00
+Daisy Perry,daisy.perry@company.co.uk,2026-03-11 08:47:26.439718+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-11 08:51:38.439718+00:00,2026-03-11 09:12:25.439718+00:00
+Lucy Webb,lucy.webb@company.co.uk,2026-12-22 09:40:07.195308+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-22 10:32:19.195308+00:00,2026-12-22 11:02:03.195308+00:00
+Henry Watson,henry.watson@company.co.uk,2025-09-03 09:09:03.504443+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2025-09-03 09:10:29.504443+01:00,2025-09-03 09:36:03.504443+01:00
+Millie Henderson,millie.henderson@company.co.uk,2026-10-26 11:12:03.142944+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,For approval,2026-10-26 11:57:31.142944+00:00,2026-10-26 12:34:29.142944+00:00
+Ethan Long,ethan.long@company.co.uk,2025-09-29 08:30:24.326145+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-09-29 08:33:22.326145+01:00,2025-09-29 08:53:43.326145+01:00
+Oscar Ward,oscar.ward@company.co.uk,2025-01-22 08:15:37.190826+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-22 08:27:28.190826+00:00,2025-01-22 08:37:06.190826+00:00
+Jack Parker,jack.parker@company.co.uk,2026-04-07 08:49:18.490196+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2026-04-07 09:47:31.490196+01:00,2026-04-07 10:38:56.490196+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2026-01-12 08:29:08.330251+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-12 09:00:53.330251+00:00,2026-01-12 09:05:42.330251+00:00
+Noah Edwards,noah.edwards@company.co.uk,2025-10-06 08:41:42.825082+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-10-06 09:21:09.825082+01:00,2025-10-06 10:05:57.825082+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2025-05-22 09:39:19.442402+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-05-22 10:11:22.442402+01:00,2025-05-22 10:33:05.442402+01:00
+Millie Henderson,millie.henderson@company.co.uk,2026-07-02 09:54:08.501618+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-02 10:27:46.501618+01:00,2026-07-02 10:53:43.501618+01:00
+Alice Powell,alice.powell@company.co.uk,2025-08-14 09:17:54.470448+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-08-14 09:56:36.470448+01:00,2025-08-14 10:05:05.470448+01:00
+Poppy Russell,poppy.russell@company.co.uk,2026-05-18 08:46:07.880432+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,For approval,2026-05-18 08:56:35.880432+01:00,2026-05-18 09:42:36.880432+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-06-18 09:33:28.141799+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-18 09:39:07.141799+01:00,2026-06-18 10:30:59.141799+01:00
+Ryan Fox,ryan.fox@company.co.uk,2026-04-30 09:36:24.952724+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2026-04-30 10:07:56.952724+01:00,2026-04-30 10:27:24.952724+01:00
+Lucas Howard,lucas.howard@company.co.uk,2025-09-02 09:38:15.557899+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-09-02 09:39:23.557899+01:00,2025-09-02 10:28:38.557899+01:00
+Henry Watson,henry.watson@company.co.uk,2026-06-12 10:12:41.527823+01:00,Harry Turner,harry.turner@company.co.uk,,,Request to approve Daily Blotter,Please see attached for your approval,2026-06-12 11:02:29.527823+01:00,2026-06-12 11:53:40.527823+01:00
+Max Graham,max.graham@company.co.uk,2025-10-20 09:48:53.759536+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-10-20 10:40:00.759536+01:00,2025-10-20 11:01:34.759536+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2025-08-06 09:06:19.844802+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,Please see attached for your approval,2025-08-06 09:17:08.844802+01:00,2025-08-06 09:56:17.844802+01:00
+Mia Collins,mia.collins@company.co.uk,2025-03-17 08:25:23.918781+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-03-17 09:14:28.918781+00:00,2025-03-17 10:05:07.918781+00:00
+James Cook,james.cook@company.co.uk,2026-04-13 09:22:10.996975+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-04-13 09:40:40.996975+01:00,2026-04-13 10:37:56.996975+01:00
+Lucy Webb,lucy.webb@company.co.uk,2026-12-24 10:49:51.040139+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-12-24 11:49:26.040139+00:00,2026-12-24 11:54:18.040139+00:00
+Oscar Ward,oscar.ward@company.co.uk,2026-06-03 09:02:50.988835+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-03 09:11:32.988835+01:00,2026-06-03 09:52:50.988835+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2026-08-27 08:05:09.606371+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-08-27 08:31:19.606371+01:00,2026-08-27 09:26:00.606371+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-08-04 09:13:48.344154+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2026-08-04 09:15:19.344154+01:00,2026-08-04 10:09:36.344154+01:00
+Sophie Price,sophie.price@company.co.uk,2025-06-24 09:51:16.897616+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-24 10:48:01.897616+01:00,2025-06-24 10:57:34.897616+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-10-23 09:07:12.715201+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-10-23 10:02:13.715201+01:00,2026-10-23 10:21:36.715201+01:00
+Poppy Russell,poppy.russell@company.co.uk,2025-12-10 08:53:50.862231+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,For approval,2025-12-10 09:29:00.862231+00:00,2025-12-10 09:30:04.862231+00:00
+Emily Wood,emily.wood@company.co.uk,2026-04-24 09:41:39.418834+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,For approval,2026-04-24 09:55:04.418834+01:00,2026-04-24 09:59:27.418834+01:00
+Daniel Fisher,daniel.fisher@company.co.uk,2025-01-06 08:16:22.098686+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-01-06 09:09:54.098686+00:00,2025-01-06 09:51:21.098686+00:00
+William Phillips,william.phillips@company.co.uk,2026-11-09 09:39:12.370685+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,Please see attached for your approval,2026-11-09 09:51:04.370685+00:00,2026-11-09 09:52:24.370685+00:00
+Daniel Fisher,daniel.fisher@company.co.uk,2026-03-19 09:22:31.105592+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-19 10:11:19.105592+00:00,2026-03-19 11:06:15.105592+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-06-04 08:31:35.597589+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-04 08:57:03.597589+01:00,2026-06-04 09:13:06.597589+01:00
+Jack Parker,jack.parker@company.co.uk,2026-02-10 08:56:46.880375+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,For approval,2026-02-10 09:16:12.880375+00:00,2026-02-10 09:50:52.880375+00:00
+Max Graham,max.graham@company.co.uk,2026-08-21 08:49:53.785385+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2026-08-21 09:39:52.785385+01:00,2026-08-21 10:01:55.785385+01:00
+Phoebe Murray,phoebe.murray@company.co.uk,2025-04-08 08:48:58.251464+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-08 09:48:52.251464+01:00,2025-04-08 10:42:18.251464+01:00
+Alice Powell,alice.powell@company.co.uk,2025-07-14 08:57:05.218554+01:00,Florence Barnes,florence.barnes@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,For approval,2025-07-14 09:29:39.218554+01:00,2025-07-14 10:13:25.218554+01:00
+Lucy Webb,lucy.webb@company.co.uk,2026-11-16 09:36:15.317727+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-16 10:13:49.317727+00:00,2026-11-16 10:31:17.317727+00:00
+Jacob Butler,jacob.butler@company.co.uk,2026-04-03 09:37:14.736551+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-03 10:28:17.736551+01:00,2026-04-03 10:41:26.736551+01:00
+Lucas Howard,lucas.howard@company.co.uk,2025-07-30 08:26:04.162460+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-30 08:31:01.162460+01:00,2025-07-30 09:20:43.162460+01:00
+Jessica Hart,jessica.hart@company.co.uk,2025-05-28 09:48:37.257112+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,For approval,2025-05-28 10:03:31.257112+01:00,2025-05-28 10:58:21.257112+01:00
+Max Graham,max.graham@company.co.uk,2025-01-24 08:45:07.976973+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-24 09:18:08.976973+00:00,2025-01-24 10:11:24.976973+00:00
+Daniel Fisher,daniel.fisher@company.co.uk,2025-01-20 09:09:55.393433+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-20 10:07:25.393433+00:00,2025-01-20 10:35:45.393433+00:00
+Alice Powell,alice.powell@company.co.uk,2025-01-03 09:52:04.575050+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2025-01-03 10:28:12.575050+00:00,2025-01-03 10:39:51.575050+00:00
+Ethan Long,ethan.long@company.co.uk,2026-09-02 09:48:16.419168+01:00,Isla Mitchell,isla.mitchell@company.co.uk,,,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-02 10:06:54.419168+01:00,2026-09-02 10:53:48.419168+01:00
+Adam Dixon,adam.dixon@company.co.uk,2026-03-17 08:46:58.442945+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-17 09:33:18.442945+00:00,2026-03-17 09:54:13.442945+00:00
+Chloe Carter,chloe.carter@company.co.uk,2026-07-10 09:24:14.996426+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2026-07-10 09:33:59.996426+01:00,2026-07-10 10:19:46.996426+01:00
+James Cook,james.cook@company.co.uk,2025-07-16 08:06:20.505176+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-16 09:03:50.505176+01:00,2025-07-16 09:52:45.505176+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-06-29 08:16:48.267668+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2026-06-29 08:49:02.267668+01:00,2026-06-29 09:46:23.267668+01:00
+Freya Bailey,freya.bailey@company.co.uk,2025-09-04 08:12:19.422811+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,Please see attached for your approval,2025-09-04 08:38:38.422811+01:00,2025-09-04 09:24:38.422811+01:00
+Florence Barnes,florence.barnes@company.co.uk,2025-03-14 08:51:24.831660+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-14 08:56:25.831660+00:00,2025-03-14 09:30:29.831660+00:00
+Freya Bailey,freya.bailey@company.co.uk,2025-11-13 09:35:00.920712+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,For approval,2025-11-13 09:56:03.920712+00:00,2025-11-13 10:54:31.920712+00:00
+Thomas Bell,thomas.bell@company.co.uk,2026-01-28 08:40:11.744932+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2026-01-28 08:44:58.744932+00:00,2026-01-28 09:43:46.744932+00:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-07-09 09:38:33.777015+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2026-07-09 10:03:39.777015+01:00,2026-07-09 11:01:07.777015+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-01-06 09:56:05.915061+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2026-01-06 10:16:12.915061+00:00,2026-01-06 10:43:07.915061+00:00
+Florence Barnes,florence.barnes@company.co.uk,2026-01-30 10:55:59.367932+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-30 11:11:26.367932+00:00,2026-01-30 11:28:19.367932+00:00
+Leo Reed,leo.reed@company.co.uk,2025-07-28 09:03:07.558506+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2025-07-28 09:19:00.558506+01:00,2025-07-28 09:22:37.558506+01:00
+Lily Richardson,lily.richardson@company.co.uk,2026-03-12 08:08:14.790581+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2026-03-12 09:02:46.790581+00:00,2026-03-12 09:46:07.790581+00:00
+Grace Morgan,grace.morgan@company.co.uk,2025-01-08 09:10:20.229084+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,Please see attached for your approval,2025-01-08 09:39:50.229084+00:00,2025-01-08 09:43:27.229084+00:00
+Lily Richardson,lily.richardson@company.co.uk,2026-09-07 08:05:08.069629+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,For approval,2026-09-07 08:25:42.069629+01:00,2026-09-07 08:26:03.069629+01:00
+Evie Gray,evie.gray@company.co.uk,2025-02-13 09:26:27.279231+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2025-02-13 10:17:19.279231+00:00,2025-02-13 11:15:50.279231+00:00
+Ella Brooks,ella.brooks@company.co.uk,2025-04-11 09:43:38.707245+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,For approval,2025-04-11 10:28:54.707245+01:00,2025-04-11 10:47:10.707245+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-07-31 08:53:19.854138+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2025-07-31 09:05:30.854138+01:00,2025-07-31 09:53:45.854138+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-11-13 09:16:21.741155+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,Please see attached for your approval,2026-11-13 09:42:06.741155+00:00,2026-11-13 10:42:03.741155+00:00
+Grace Morgan,grace.morgan@company.co.uk,2025-08-12 09:26:59.640518+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,For approval,2025-08-12 09:43:21.640518+01:00,2025-08-12 09:45:51.640518+01:00
+Theo Jameson,theo.jameson@company.co.uk,2025-01-01 08:44:17.160760+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,For approval,2025-01-01 08:44:31.160760+00:00,2025-01-01 09:15:14.160760+00:00
+Lucas Howard,lucas.howard@company.co.uk,2025-03-11 09:47:07.793723+00:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-11 10:27:32.793723+00:00,2025-03-11 10:49:18.793723+00:00
+Chloe Carter,chloe.carter@company.co.uk,2026-02-25 09:57:02.775665+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,Please see attached for your approval,2026-02-25 10:04:59.775665+00:00,2026-02-25 10:45:28.775665+00:00
+Freya Bailey,freya.bailey@company.co.uk,2025-09-08 09:40:19.444718+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-09-08 10:33:38.444718+01:00,2025-09-08 11:17:45.444718+01:00
+Leo Reed,leo.reed@company.co.uk,2025-12-25 09:15:20.876597+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-12-25 09:36:50.876597+00:00,2025-12-25 10:01:59.876597+00:00
+Charlie Kelly,charlie.kelly@company.co.uk,2025-05-01 08:43:17.459007+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-01 08:48:07.459007+01:00,2025-05-01 09:11:22.459007+01:00
+Henry Watson,henry.watson@company.co.uk,2025-07-04 08:53:43.716136+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-07-04 09:05:39.716136+01:00,2025-07-04 09:43:16.716136+01:00
+Daisy Perry,daisy.perry@company.co.uk,2025-09-30 09:01:55.037787+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2025-09-30 09:50:37.037787+01:00,2025-09-30 10:18:05.037787+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2025-04-10 09:40:24.670323+01:00,Poppy Russell,poppy.russell@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-10 10:07:15.670323+01:00,2025-04-10 10:26:03.670323+01:00
+Daisy Perry,daisy.perry@company.co.uk,2026-10-15 09:45:41.341902+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,For approval,2026-10-15 10:38:30.341902+01:00,2026-10-15 11:21:11.341902+01:00
+Leo Reed,leo.reed@company.co.uk,2026-01-21 09:38:44.909922+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-21 10:04:21.909922+00:00,2026-01-21 10:30:55.909922+00:00
+Jacob Butler,jacob.butler@company.co.uk,2025-09-26 08:09:31.349007+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-09-26 08:12:33.349007+01:00,2025-09-26 08:50:40.349007+01:00
+Zoe Stevens,zoe.stevens@company.co.uk,2026-11-20 09:17:27.443198+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,Please see attached for your approval,2026-11-20 09:28:53.443198+00:00,2026-11-20 10:01:13.443198+00:00
+Isaac Holmes,isaac.holmes@company.co.uk,2025-10-14 08:11:19.756090+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-10-14 08:54:43.756090+01:00,2025-10-14 09:09:50.756090+01:00
+Leo Reed,leo.reed@company.co.uk,2025-04-18 08:57:43.953190+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,Please see attached for your approval,2025-04-18 09:47:23.953190+01:00,2025-04-18 09:56:12.953190+01:00
+Jacob Butler,jacob.butler@company.co.uk,2025-09-22 09:47:35.384094+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-09-22 10:33:40.384094+01:00,2025-09-22 10:54:16.384094+01:00
+Daisy Perry,daisy.perry@company.co.uk,2026-04-28 08:31:36.739687+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,Please see attached for your approval,2026-04-28 08:55:19.739687+01:00,2026-04-28 09:53:36.739687+01:00
+Lucy Webb,lucy.webb@company.co.uk,2025-08-15 08:56:01.494091+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-08-15 09:49:40.494091+01:00,2025-08-15 10:06:54.494091+01:00
+Alice Powell,alice.powell@company.co.uk,2025-03-18 09:32:26.018286+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2025-03-18 10:23:17.018286+00:00,2025-03-18 10:28:03.018286+00:00
+Jack Parker,jack.parker@company.co.uk,2026-09-14 09:10:03.604880+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-14 09:59:20.604880+01:00,2026-09-14 10:09:11.604880+01:00
+Florence Barnes,florence.barnes@company.co.uk,2026-06-01 09:06:08.792037+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-06-01 09:41:31.792037+01:00,2026-06-01 09:59:23.792037+01:00
+Leo Reed,leo.reed@company.co.uk,2026-11-18 08:30:22.640166+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,For approval,2026-11-18 08:50:55.640166+00:00,2026-11-18 09:37:56.640166+00:00
+Phoebe Murray,phoebe.murray@company.co.uk,2025-02-07 09:06:06.070285+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-07 09:37:58.070285+00:00,2025-02-07 10:17:00.070285+00:00
+Molly Warren,molly.warren@company.co.uk,2026-08-14 08:16:46.764785+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2026-08-14 08:21:44.764785+01:00,2026-08-14 09:02:41.764785+01:00
+Zoe Stevens,zoe.stevens@company.co.uk,2026-09-03 09:30:34.794696+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-03 10:12:30.794696+01:00,2026-09-03 10:46:13.794696+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-06-06 09:26:42.290385+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-06-06 09:45:16.290385+01:00,2025-06-06 09:47:00.290385+01:00
+Leo Reed,leo.reed@company.co.uk,2026-07-14 09:03:18.988652+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-14 09:05:28.988652+01:00,2026-07-14 09:17:16.988652+01:00
+Millie Henderson,millie.henderson@company.co.uk,2025-06-19 11:08:29.817650+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-19 11:15:05.817650+01:00,2025-06-19 11:33:52.817650+01:00
+Thomas Bell,thomas.bell@company.co.uk,2026-11-24 09:01:13.746412+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-24 09:53:12.746412+00:00,2026-11-24 10:11:01.746412+00:00
+Max Graham,max.graham@company.co.uk,2026-11-26 09:50:37.886516+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-26 10:29:13.886516+00:00,2026-11-26 10:30:57.886516+00:00
+Ethan Long,ethan.long@company.co.uk,2026-09-17 08:37:37.197994+01:00,Henry Watson,henry.watson@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,For approval,2026-09-17 08:54:55.197994+01:00,2026-09-17 09:46:14.197994+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2025-07-01 08:20:17.366054+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2025-07-01 08:48:09.366054+01:00,2025-07-01 09:01:27.366054+01:00
+Lucy Webb,lucy.webb@company.co.uk,2026-03-26 09:10:43.632142+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-26 09:50:49.632142+00:00,2026-03-26 10:15:24.632142+00:00
+Mia Collins,mia.collins@company.co.uk,2026-12-01 08:35:32.493579+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-01 09:16:51.493579+00:00,2026-12-01 10:07:48.493579+00:00
+Max Graham,max.graham@company.co.uk,2025-07-03 09:52:53.456611+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-03 10:36:28.456611+01:00,2025-07-03 11:22:25.456611+01:00
+Max Graham,max.graham@company.co.uk,2025-11-07 08:21:01.432324+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-07 09:14:46.432324+00:00,2025-11-07 10:07:45.432324+00:00
+Theo Jameson,theo.jameson@company.co.uk,2026-09-16 08:46:16.936283+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2026-09-16 09:13:14.936283+01:00,2026-09-16 09:41:06.936283+01:00
+Lucas Howard,lucas.howard@company.co.uk,2025-02-05 09:56:43.254052+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-05 10:37:36.254052+00:00,2025-02-05 11:35:25.254052+00:00
+Jacob Butler,jacob.butler@company.co.uk,2026-05-29 08:49:07.420337+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2026-05-29 09:35:15.420337+01:00,2026-05-29 09:35:24.420337+01:00
+Molly Warren,molly.warren@company.co.uk,2025-02-06 09:56:32.689948+00:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,For approval,2025-02-06 10:46:14.689948+00:00,2025-02-06 10:48:11.689948+00:00
+Grace Morgan,grace.morgan@company.co.uk,2025-08-18 08:46:44.162105+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,For approval,2025-08-18 09:34:13.162105+01:00,2025-08-18 09:47:36.162105+01:00
+Chloe Carter,chloe.carter@company.co.uk,2026-02-17 09:44:13.380343+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-17 10:28:53.380343+00:00,2026-02-17 10:56:55.380343+00:00
+Lucas Howard,lucas.howard@company.co.uk,2025-07-08 08:29:22.758065+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-07-08 08:57:43.758065+01:00,2025-07-08 09:21:16.758065+01:00
+William Phillips,william.phillips@company.co.uk,2025-09-15 08:36:19.968073+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,For approval,2025-09-15 09:05:14.968073+01:00,2025-09-15 09:46:56.968073+01:00
+Florence Barnes,florence.barnes@company.co.uk,2026-09-23 09:22:10.472127+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,Please see attached for your approval,2026-09-23 10:11:29.472127+01:00,2026-09-23 10:29:29.472127+01:00
+Arthur Cooper,arthur.cooper@company.co.uk,2025-11-04 08:41:18.370441+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-04 09:15:17.370441+00:00,2025-11-04 09:36:01.370441+00:00
+Thomas Bell,thomas.bell@company.co.uk,2025-12-16 08:58:46.323287+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-12-16 09:58:28.323287+00:00,2025-12-16 10:29:44.323287+00:00
+Florence Barnes,florence.barnes@company.co.uk,2025-05-27 09:55:19.037968+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2025-05-27 10:52:37.037968+01:00,2025-05-27 11:24:10.037968+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-03-06 09:58:52.080509+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2025-03-06 10:38:15.080509+00:00,2025-03-06 11:29:56.080509+00:00
+Ella Brooks,ella.brooks@company.co.uk,2025-03-04 08:20:24.456531+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-04 08:24:35.456531+00:00,2025-03-04 08:31:24.456531+00:00
+William Phillips,william.phillips@company.co.uk,2025-05-30 09:35:48.729927+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2025-05-30 10:16:56.729927+01:00,2025-05-30 11:16:55.729927+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2025-06-16 08:04:45.614589+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-16 08:48:26.614589+01:00,2025-06-16 09:03:20.614589+01:00
+Ethan Long,ethan.long@company.co.uk,2025-12-08 09:02:58.135113+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,For approval,2025-12-08 09:49:01.135113+00:00,2025-12-08 10:42:52.135113+00:00
+Isaac Holmes,isaac.holmes@company.co.uk,2025-04-28 09:55:56.711789+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-28 10:35:09.711789+01:00,2025-04-28 11:01:30.711789+01:00
+James Cook,james.cook@company.co.uk,2025-08-21 09:29:22.735268+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-08-21 10:18:12.735268+01:00,2025-08-21 10:59:37.735268+01:00
+Arthur Cooper,arthur.cooper@company.co.uk,2025-02-19 09:01:48.575488+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-02-19 09:06:52.575488+00:00,2025-02-19 09:20:05.575488+00:00
+Molly Warren,molly.warren@company.co.uk,2026-10-29 09:17:29.752629+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-10-29 09:22:10.752629+00:00,2026-10-29 09:41:16.752629+00:00
+William Phillips,william.phillips@company.co.uk,2025-08-28 09:30:50.232460+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2025-08-28 09:35:18.232460+01:00,2025-08-28 09:53:33.232460+01:00
+Ryan Fox,ryan.fox@company.co.uk,2025-10-09 08:05:37.851730+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2025-10-09 08:37:24.851730+01:00,2025-10-09 08:58:17.851730+01:00
+Ryan Fox,ryan.fox@company.co.uk,2026-09-21 08:54:10.302776+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-21 08:55:54.302776+01:00,2026-09-21 09:11:17.302776+01:00
+Theo Jameson,theo.jameson@company.co.uk,2026-03-24 09:26:29.294275+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2026-03-24 10:00:24.294275+00:00,2026-03-24 10:41:46.294275+00:00
+Ella Brooks,ella.brooks@company.co.uk,2025-04-04 09:24:16.403482+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,Please see attached for your approval,2025-04-04 10:11:49.403482+01:00,2025-04-04 10:38:24.403482+01:00
+James Cook,james.cook@company.co.uk,2026-07-24 08:23:31.289461+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,Please see attached for your approval,2026-07-24 09:14:24.289461+01:00,2026-07-24 09:15:44.289461+01:00
+Daisy Perry,daisy.perry@company.co.uk,2026-02-04 10:22:19.188099+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-04 10:24:29.188099+00:00,2026-02-04 11:05:44.188099+00:00
+Arthur Cooper,arthur.cooper@company.co.uk,2026-08-19 09:29:47.203377+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2026-08-19 10:28:08.203377+01:00,2026-08-19 10:47:51.203377+01:00
+Sophie Price,sophie.price@company.co.uk,2026-12-15 09:21:58.504873+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2026-12-15 09:40:02.504873+00:00,2026-12-15 09:51:31.504873+00:00
+Thomas Bell,thomas.bell@company.co.uk,2025-08-05 08:10:46.837783+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-08-05 08:13:04.837783+01:00,2025-08-05 09:05:02.837783+01:00
+Lucas Howard,lucas.howard@company.co.uk,2026-07-22 08:56:14.901249+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-22 09:30:17.901249+01:00,2026-07-22 09:33:42.901249+01:00
+Chloe Carter,chloe.carter@company.co.uk,2025-04-30 09:23:56.262848+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,Please see attached for your approval,2025-04-30 09:31:00.262848+01:00,2025-04-30 10:08:44.262848+01:00
+Ryan Fox,ryan.fox@company.co.uk,2025-01-29 08:39:59.631898+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,For approval,2025-01-29 09:09:30.631898+00:00,2025-01-29 09:53:45.631898+00:00
+Phoebe Murray,phoebe.murray@company.co.uk,2025-06-23 09:35:46.709614+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2025-06-23 10:24:20.709614+01:00,2025-06-23 10:31:11.709614+01:00
+Ava Hughes,ava.hughes@company.co.uk,2025-05-23 08:18:24.919983+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2025-05-23 09:00:21.919983+01:00,2025-05-23 09:04:31.919983+01:00
+Emily Wood,emily.wood@company.co.uk,2026-10-13 08:27:37.018827+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,For approval,2026-10-13 09:26:11.018827+01:00,2026-10-13 09:46:32.018827+01:00
+James Cook,james.cook@company.co.uk,2025-09-11 08:10:31.006027+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2025-09-11 08:20:30.006027+01:00,2025-09-11 09:04:47.006027+01:00
+Max Graham,max.graham@company.co.uk,2025-07-02 09:53:41.389645+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-02 09:58:36.389645+01:00,2025-07-02 10:52:23.389645+01:00
+Ella Brooks,ella.brooks@company.co.uk,2025-01-31 08:58:22.082497+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,Please see attached for your approval,2025-01-31 09:55:00.082497+00:00,2025-01-31 10:01:30.082497+00:00
+Ava Hughes,ava.hughes@company.co.uk,2026-04-21 10:06:04.135412+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-04-21 10:55:24.135412+01:00,2026-04-21 11:48:10.135412+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-10-08 08:31:32.370403+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-10-08 09:14:12.370403+01:00,2025-10-08 09:20:07.370403+01:00
+Freya Bailey,freya.bailey@company.co.uk,2026-06-22 08:30:23.906797+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,For approval,2026-06-22 08:36:18.906797+01:00,2026-06-22 09:06:19.906797+01:00
+Ella Brooks,ella.brooks@company.co.uk,2026-05-27 08:21:19.044383+01:00,Ruby Murphy,ruby.murphy@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-05-27 08:42:00.044383+01:00,2026-05-27 09:24:17.044383+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2026-05-13 09:08:03.915491+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2026-05-13 09:54:34.915491+01:00,2026-05-13 10:02:26.915491+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2026-02-19 08:14:03.561794+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2026-02-19 09:07:48.561794+00:00,2026-02-19 09:31:38.561794+00:00
+Jack Parker,jack.parker@company.co.uk,2025-02-14 09:11:05.599352+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-14 09:13:22.599352+00:00,2025-02-14 09:51:33.599352+00:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-10-22 09:18:33.989652+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-10-22 09:41:19.989652+01:00,2026-10-22 09:57:16.989652+01:00
+Jessica Hart,jessica.hart@company.co.uk,2025-08-13 09:21:06.765644+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-08-13 10:19:41.765644+01:00,2025-08-13 10:58:27.765644+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2025-02-21 08:46:20.973746+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-21 09:39:15.973746+00:00,2025-02-21 09:50:54.973746+00:00
+Jacob Butler,jacob.butler@company.co.uk,2026-05-22 08:35:54.066452+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,For approval,2026-05-22 08:44:05.066452+01:00,2026-05-22 08:52:04.066452+01:00
+Molly Warren,molly.warren@company.co.uk,2025-11-03 08:46:40.683300+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,For approval,2025-11-03 09:18:23.683300+00:00,2025-11-03 09:33:27.683300+00:00
+Daniel Fisher,daniel.fisher@company.co.uk,2025-12-02 09:20:41.720410+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,For approval,2025-12-02 09:45:38.720410+00:00,2025-12-02 10:03:21.720410+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-08-07 08:11:25.654707+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,For approval,2026-08-07 08:39:58.654707+01:00,2026-08-07 09:31:52.654707+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-07-17 09:14:01.051783+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,For approval,2026-07-17 09:39:37.051783+01:00,2026-07-17 09:43:05.051783+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2025-12-11 09:54:42.971396+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-11 10:38:30.971396+00:00,2025-12-11 10:45:26.971396+00:00
+Daisy Perry,daisy.perry@company.co.uk,2025-04-29 08:37:25.458867+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,For approval,2025-04-29 09:15:15.458867+01:00,2025-04-29 09:40:43.458867+01:00
+Lucy Webb,lucy.webb@company.co.uk,2025-05-02 09:34:59.605884+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2025-05-02 10:26:36.605884+01:00,2025-05-02 10:35:13.605884+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2025-04-17 09:18:04.614085+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-17 10:00:53.614085+01:00,2025-04-17 10:57:13.614085+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-10-02 09:05:14.369793+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,Please see attached for your approval,2026-10-02 09:56:07.369793+01:00,2026-10-02 10:38:29.369793+01:00
+Mia Collins,mia.collins@company.co.uk,2026-11-05 10:42:46.443456+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-05 11:23:34.443456+00:00,2026-11-05 11:45:23.443456+00:00
+Ava Hughes,ava.hughes@company.co.uk,2026-04-08 09:27:56.923236+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-08 10:10:44.923236+01:00,2026-04-08 11:08:00.923236+01:00
+Phoebe Murray,phoebe.murray@company.co.uk,2025-03-13 09:40:02.976454+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-13 09:59:52.976454+00:00,2025-03-13 10:47:19.976454+00:00
+Sophie Price,sophie.price@company.co.uk,2025-09-09 08:27:40.478316+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2025-09-09 08:37:22.478316+01:00,2025-09-09 09:16:43.478316+01:00
+Leo Reed,leo.reed@company.co.uk,2025-04-23 08:50:18.116514+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-04-23 08:54:08.116514+01:00,2025-04-23 09:00:46.116514+01:00
+Leo Reed,leo.reed@company.co.uk,2025-11-21 09:53:43.188696+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-21 09:56:05.188696+00:00,2025-11-21 10:33:08.188696+00:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-07-07 09:17:42.975247+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,Please see attached for your approval,2026-07-07 09:48:26.975247+01:00,2026-07-07 10:39:29.975247+01:00
+Chloe Carter,chloe.carter@company.co.uk,2026-09-25 09:38:46.489577+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-25 10:10:23.489577+01:00,2026-09-25 10:32:07.489577+01:00
+Daisy Perry,daisy.perry@company.co.uk,2025-02-18 09:10:28.842970+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,For approval,2025-02-18 09:27:00.842970+00:00,2025-02-18 09:32:20.842970+00:00
+Nathan Palmer,nathan.palmer@company.co.uk,2026-02-06 09:38:28.189854+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2026-02-06 09:52:00.189854+00:00,2026-02-06 10:01:32.189854+00:00
+Phoebe Murray,phoebe.murray@company.co.uk,2025-08-22 09:55:47.346815+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,Please see attached for your approval,2025-08-22 10:54:45.346815+01:00,2025-08-22 11:43:46.346815+01:00
+Emily Wood,emily.wood@company.co.uk,2026-07-23 09:14:31.242775+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-23 10:05:29.242775+01:00,2026-07-23 10:18:04.242775+01:00
+William Phillips,william.phillips@company.co.uk,2026-06-02 09:16:52.099425+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-02 09:38:47.099425+01:00,2026-06-02 10:06:35.099425+01:00
+Freya Bailey,freya.bailey@company.co.uk,2026-01-26 09:36:41.660244+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,For approval,2026-01-26 10:21:12.660244+00:00,2026-01-26 10:24:31.660244+00:00
+Thomas Bell,thomas.bell@company.co.uk,2025-01-13 08:53:40.684448+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-13 09:02:34.684448+00:00,2025-01-13 09:19:06.684448+00:00
+Chloe Carter,chloe.carter@company.co.uk,2026-01-07 09:44:44.519365+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,Please see attached for your approval,2026-01-07 10:17:19.519365+00:00,2026-01-07 10:20:37.519365+00:00
+Leo Reed,leo.reed@company.co.uk,2026-08-31 09:38:08.186903+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-31 10:21:00.186903+01:00,2026-08-31 10:32:25.186903+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-12-23 08:55:25.067249+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2026-12-23 09:08:11.067249+00:00,2026-12-23 09:10:31.067249+00:00
+Lucas Howard,lucas.howard@company.co.uk,2026-09-10 09:20:57.742687+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,For approval,2026-09-10 10:15:28.742687+01:00,2026-09-10 10:27:06.742687+01:00
+Jessica Hart,jessica.hart@company.co.uk,2026-03-23 09:15:05.944798+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2026-03-23 09:15:17.944798+00:00,2026-03-23 10:11:11.944798+00:00
+Emily Wood,emily.wood@company.co.uk,2026-05-15 09:35:03.300919+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,For approval,2026-05-15 09:59:59.300919+01:00,2026-05-15 10:16:41.300919+01:00
+Lucy Webb,lucy.webb@company.co.uk,2025-09-17 09:42:58.973115+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,Please see attached for your approval,2025-09-17 09:56:48.973115+01:00,2025-09-17 10:04:40.973115+01:00
+Ethan Long,ethan.long@company.co.uk,2025-09-16 08:33:24.553182+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,For approval,2025-09-16 09:30:09.553182+01:00,2025-09-16 10:02:54.553182+01:00
+Evie Gray,evie.gray@company.co.uk,2025-12-04 08:29:13.312891+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-04 08:45:20.312891+00:00,2025-12-04 09:07:01.312891+00:00
+Arthur Cooper,arthur.cooper@company.co.uk,2025-05-15 11:12:27.092725+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2025-05-15 11:40:15.092725+01:00,2025-05-15 12:18:11.092725+01:00
+Jacob Butler,jacob.butler@company.co.uk,2025-03-10 08:38:10.599825+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2025-03-10 08:39:45.599825+00:00,2025-03-10 09:35:40.599825+00:00
+Poppy Russell,poppy.russell@company.co.uk,2026-02-16 09:51:46.170472+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-16 10:39:07.170472+00:00,2026-02-16 11:03:16.170472+00:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-05-20 09:03:31.259365+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-20 09:12:34.259365+01:00,2025-05-20 09:55:52.259365+01:00
+Molly Warren,molly.warren@company.co.uk,2025-09-10 09:09:53.305015+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-09-10 09:20:22.305015+01:00,2025-09-10 10:01:56.305015+01:00
+William Phillips,william.phillips@company.co.uk,2026-02-03 09:29:55.448569+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,For approval,2026-02-03 10:15:46.448569+00:00,2026-02-03 11:07:49.448569+00:00
+Oscar Ward,oscar.ward@company.co.uk,2025-01-30 09:45:12.345167+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2025-01-30 10:38:56.345167+00:00,2025-01-30 10:51:45.345167+00:00
+Ethan Long,ethan.long@company.co.uk,2025-07-18 09:24:36.644255+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,For approval,2025-07-18 09:39:40.644255+01:00,2025-07-18 10:03:20.644255+01:00
+Thomas Bell,thomas.bell@company.co.uk,2026-07-29 09:33:07.595937+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-29 09:45:04.595937+01:00,2026-07-29 10:06:17.595937+01:00
+Evie Gray,evie.gray@company.co.uk,2026-04-20 09:14:48.308704+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-04-20 09:24:14.308704+01:00,2026-04-20 09:34:54.308704+01:00
+Phoebe Murray,phoebe.murray@company.co.uk,2026-05-04 08:44:23.771648+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,Please see attached for your approval,2026-05-04 08:51:59.771648+01:00,2026-05-04 09:35:10.771648+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-11-17 08:08:28.077642+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-17 08:19:16.077642+00:00,2026-11-17 08:31:41.077642+00:00
+Chloe Carter,chloe.carter@company.co.uk,2025-06-04 08:15:14.162410+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2025-06-04 08:56:20.162410+01:00,2025-06-04 09:51:04.162410+01:00
+Noah Edwards,noah.edwards@company.co.uk,2026-12-17 09:35:32.126828+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2026-12-17 09:53:36.126828+00:00,2026-12-17 10:25:20.126828+00:00
+Emily Wood,emily.wood@company.co.uk,2026-10-01 09:22:55.094851+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,For approval,2026-10-01 10:16:39.094851+01:00,2026-10-01 11:10:03.094851+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2026-12-28 08:09:32.170049+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2026-12-28 08:48:19.170049+00:00,2026-12-28 08:48:47.170049+00:00
+Jessica Hart,jessica.hart@company.co.uk,2026-12-18 09:00:49.967598+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-12-18 09:14:32.967598+00:00,2026-12-18 09:36:36.967598+00:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-12-16 08:33:48.705424+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,For approval,2026-12-16 08:38:09.705424+00:00,2026-12-16 09:27:32.705424+00:00
+William Phillips,william.phillips@company.co.uk,2026-01-13 09:01:08.765249+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2026-01-13 09:08:06.765249+00:00,2026-01-13 10:03:53.765249+00:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-10-10 09:09:44.267246+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-10-10 09:41:35.267246+01:00,2025-10-10 09:45:50.267246+01:00
+James Cook,james.cook@company.co.uk,2026-05-05 08:59:07.946146+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,Please see attached for your approval,2026-05-05 09:08:51.946146+01:00,2026-05-05 09:54:30.946146+01:00
+Sophie Price,sophie.price@company.co.uk,2026-04-27 09:38:38.529479+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,For approval,2026-04-27 09:53:23.529479+01:00,2026-04-27 10:14:54.529479+01:00
+Max Graham,max.graham@company.co.uk,2026-10-05 09:59:56.072794+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-10-05 10:45:33.072794+01:00,2026-10-05 10:50:58.072794+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2025-06-05 09:56:40.440152+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-05 10:05:27.440152+01:00,2025-06-05 10:35:13.440152+01:00
+Mia Collins,mia.collins@company.co.uk,2025-11-18 08:53:40.600960+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-18 08:53:48.600960+00:00,2025-11-18 09:31:42.600960+00:00
+Mia Collins,mia.collins@company.co.uk,2026-01-16 08:57:42.871900+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,Please see attached for your approval,2026-01-16 09:43:37.871900+00:00,2026-01-16 10:28:12.871900+00:00
+Mia Collins,mia.collins@company.co.uk,2025-11-12 10:25:57.737838+00:00,Amelia Clarke,amelia.clarke@company.co.uk,,,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-12 10:50:32.737838+00:00,2025-11-12 11:33:46.737838+00:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-02-20 09:32:13.405635+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,Please see attached for your approval,2025-02-20 10:03:38.405635+00:00,2025-02-20 11:01:08.405635+00:00
+Noah Edwards,noah.edwards@company.co.uk,2026-10-07 08:39:54.727429+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,Please see attached for your approval,2026-10-07 09:02:14.727429+01:00,2026-10-07 09:02:29.727429+01:00
+Henry Watson,henry.watson@company.co.uk,2025-11-25 08:50:58.346295+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-25 09:26:56.346295+00:00,2025-11-25 09:27:40.346295+00:00
+Lily Richardson,lily.richardson@company.co.uk,2026-08-24 08:16:06.359475+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-24 08:21:35.359475+01:00,2026-08-24 09:08:59.359475+01:00
+Ethan Long,ethan.long@company.co.uk,2026-06-15 09:22:43.949563+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,Please see attached for your approval,2026-06-15 09:37:50.949563+01:00,2026-06-15 09:45:56.949563+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2025-06-02 09:53:32.462681+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-02 10:38:06.462681+01:00,2025-06-02 10:40:47.462681+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2025-04-21 08:17:47.522573+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2025-04-21 08:49:13.522573+01:00,2025-04-21 08:57:10.522573+01:00
+Lily Richardson,lily.richardson@company.co.uk,2025-11-17 08:09:43.830007+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-17 08:40:30.830007+00:00,2025-11-17 09:38:13.830007+00:00
+Evie Gray,evie.gray@company.co.uk,2025-12-26 08:37:40.741841+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-26 09:16:55.741841+00:00,2025-12-26 09:39:03.741841+00:00
+Max Graham,max.graham@company.co.uk,2026-01-15 09:31:17.604011+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,For approval,2026-01-15 10:23:22.604011+00:00,2026-01-15 11:16:35.604011+00:00
+Henry Watson,henry.watson@company.co.uk,2026-11-25 08:35:09.125232+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2026-11-25 09:12:44.125232+00:00,2026-11-25 09:47:32.125232+00:00
+Alice Powell,alice.powell@company.co.uk,2025-05-26 08:37:21.982542+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-05-26 09:07:47.982542+01:00,2025-05-26 09:56:01.982542+01:00
+William Phillips,william.phillips@company.co.uk,2026-11-23 09:01:43.380559+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-23 09:30:07.380559+00:00,2026-11-23 09:57:25.380559+00:00
+Zoe Stevens,zoe.stevens@company.co.uk,2025-10-15 08:36:56.667093+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2025-10-15 09:25:27.667093+01:00,2025-10-15 10:04:28.667093+01:00
+Leo Reed,leo.reed@company.co.uk,2026-07-03 08:16:03.500687+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-03 08:55:25.500687+01:00,2026-07-03 09:26:09.500687+01:00
+Emily Wood,emily.wood@company.co.uk,2025-08-04 09:41:32.414344+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-08-04 10:25:37.414344+01:00,2025-08-04 10:47:32.414344+01:00
+William Phillips,william.phillips@company.co.uk,2026-12-29 09:15:22.983517+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-29 09:51:50.983517+00:00,2026-12-29 10:03:59.983517+00:00
+Jack Parker,jack.parker@company.co.uk,2025-11-26 09:00:41.642066+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,Please see attached for your approval,2025-11-26 09:34:15.642066+00:00,2025-11-26 10:26:40.642066+00:00
+Ryan Fox,ryan.fox@company.co.uk,2026-04-16 08:58:49.749661+01:00,Nathan Palmer,nathan.palmer@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-16 09:42:35.749661+01:00,2026-04-16 10:01:21.749661+01:00
+Sophie Price,sophie.price@company.co.uk,2026-06-26 08:15:11.826482+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-26 09:03:31.826482+01:00,2026-06-26 09:19:47.826482+01:00
+Freya Bailey,freya.bailey@company.co.uk,2025-11-10 09:40:07.107197+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,Please see attached for your approval,2025-11-10 10:19:42.107197+00:00,2025-11-10 10:39:59.107197+00:00
+Alice Powell,alice.powell@company.co.uk,2025-08-27 08:12:52.880530+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-08-27 08:59:57.880530+01:00,2025-08-27 09:04:30.880530+01:00
+Jessica Hart,jessica.hart@company.co.uk,2026-09-15 08:29:35.381333+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,For approval,2026-09-15 08:52:51.381333+01:00,2026-09-15 09:38:59.381333+01:00
+Noah Edwards,noah.edwards@company.co.uk,2026-01-02 08:37:34.867089+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-02 09:14:00.867089+00:00,2026-01-02 10:06:24.867089+00:00
+Chloe Carter,chloe.carter@company.co.uk,2025-07-21 09:33:51.817175+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-21 09:38:53.817175+01:00,2025-07-21 09:44:46.817175+01:00
+Theo Jameson,theo.jameson@company.co.uk,2026-11-02 11:19:02.041059+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,For approval,2026-11-02 11:30:53.041059+00:00,2026-11-02 12:26:22.041059+00:00
+Florence Barnes,florence.barnes@company.co.uk,2025-01-27 09:09:49.740584+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2025-01-27 09:16:24.740584+00:00,2025-01-27 09:25:57.740584+00:00
+Lucy Webb,lucy.webb@company.co.uk,2026-05-12 09:37:08.338942+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-05-12 10:20:05.338942+01:00,2026-05-12 10:20:19.338942+01:00
+Grace Morgan,grace.morgan@company.co.uk,2026-09-01 08:21:02.416235+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-01 08:43:27.416235+01:00,2026-09-01 09:43:25.416235+01:00
+Leo Reed,leo.reed@company.co.uk,2025-04-25 08:04:41.318995+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-04-25 08:41:17.318995+01:00,2025-04-25 08:46:25.318995+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2025-03-27 08:28:06.739312+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,Please see attached for your approval,2025-03-27 08:43:49.739312+00:00,2025-03-27 08:47:21.739312+00:00
+Leo Reed,leo.reed@company.co.uk,2025-06-18 09:43:35.258629+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-18 10:30:32.258629+01:00,2025-06-18 11:24:15.258629+01:00
+Henry Watson,henry.watson@company.co.uk,2025-04-07 09:40:07.073512+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-07 10:13:52.073512+01:00,2025-04-07 11:08:59.073512+01:00
+Noah Edwards,noah.edwards@company.co.uk,2025-08-20 08:43:42.532439+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-08-20 09:30:27.532439+01:00,2025-08-20 10:09:42.532439+01:00
+Grace Morgan,grace.morgan@company.co.uk,2025-10-02 09:51:07.589363+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-10-02 10:46:06.589363+01:00,2025-10-02 10:51:31.589363+01:00
+Henry Watson,henry.watson@company.co.uk,2026-07-28 09:27:31.950688+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,For approval,2026-07-28 10:17:56.950688+01:00,2026-07-28 10:38:41.950688+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-02-13 08:47:14.935319+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,For approval,2026-02-13 09:26:39.935319+00:00,2026-02-13 10:17:33.935319+00:00
+William Phillips,william.phillips@company.co.uk,2026-05-06 08:54:05.213000+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-05-06 09:23:35.213000+01:00,2026-05-06 09:41:45.213000+01:00
+Ella Brooks,ella.brooks@company.co.uk,2026-10-16 08:16:46.932713+01:00,Lucy Webb,lucy.webb@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2026-10-16 08:55:55.932713+01:00,2026-10-16 09:47:53.932713+01:00
+Max Graham,max.graham@company.co.uk,2025-04-15 09:06:03.200499+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-04-15 09:32:56.200499+01:00,2025-04-15 10:15:25.200499+01:00
+Alice Powell,alice.powell@company.co.uk,2026-07-21 08:48:53.636911+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2026-07-21 08:55:24.636911+01:00,2026-07-21 09:50:03.636911+01:00
+Grace Morgan,grace.morgan@company.co.uk,2026-07-06 08:13:09.134182+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2026-07-06 09:11:48.134182+01:00,2026-07-06 10:04:46.134182+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-08-26 08:56:30.966700+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,For approval,2026-08-26 09:54:46.966700+01:00,2026-08-26 10:05:34.966700+01:00
+Lucy Webb,lucy.webb@company.co.uk,2026-07-30 08:13:08.132505+01:00,Jack Parker,jack.parker@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2026-07-30 08:47:33.132505+01:00,2026-07-30 09:22:49.132505+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2026-06-19 08:14:09.203626+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-19 08:38:10.203626+01:00,2026-06-19 09:32:20.203626+01:00
+Poppy Russell,poppy.russell@company.co.uk,2025-11-19 08:19:34.565935+00:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,For approval,2025-11-19 09:12:05.565935+00:00,2025-11-19 09:32:21.565935+00:00
+Ella Brooks,ella.brooks@company.co.uk,2026-12-10 08:15:24.994347+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2026-12-10 08:41:10.994347+00:00,2026-12-10 09:33:56.994347+00:00
+Oscar Ward,oscar.ward@company.co.uk,2025-09-25 08:54:53.652925+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2025-09-25 09:46:05.652925+01:00,2025-09-25 10:29:12.652925+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-02-27 09:41:45.731216+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-27 10:20:34.731216+00:00,2026-02-27 10:50:58.731216+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-11-03 08:54:00.692599+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-03 09:27:34.692599+00:00,2026-11-03 10:01:36.692599+00:00
+Arthur Cooper,arthur.cooper@company.co.uk,2025-08-01 09:14:04.090786+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-08-01 09:24:43.090786+01:00,2025-08-01 09:43:31.090786+01:00
+James Cook,james.cook@company.co.uk,2026-06-08 08:36:53.523880+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,For approval,2026-06-08 08:38:42.523880+01:00,2026-06-08 08:40:12.523880+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2025-02-10 09:58:13.289617+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-02-10 10:34:40.289617+00:00,2025-02-10 10:54:56.289617+00:00
+Jessica Hart,jessica.hart@company.co.uk,2026-12-14 08:16:57.335148+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-12-14 08:21:01.335148+00:00,2026-12-14 09:06:27.335148+00:00
+Phoebe Murray,phoebe.murray@company.co.uk,2026-07-16 09:39:39.213583+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2026-07-16 09:45:16.213583+01:00,2026-07-16 10:30:07.213583+01:00
+William Phillips,william.phillips@company.co.uk,2026-11-11 09:11:31.113930+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,For approval,2026-11-11 09:32:47.113930+00:00,2026-11-11 09:54:36.113930+00:00
+Theo Jameson,theo.jameson@company.co.uk,2026-11-30 08:24:40.549702+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,For approval,2026-11-30 09:18:59.549702+00:00,2026-11-30 09:52:30.549702+00:00
+James Cook,james.cook@company.co.uk,2025-12-24 09:50:29.707349+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,For approval,2025-12-24 10:01:13.707349+00:00,2025-12-24 10:35:22.707349+00:00
+Molly Warren,molly.warren@company.co.uk,2025-07-11 08:53:12.478230+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-11 09:27:26.478230+01:00,2025-07-11 09:28:13.478230+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-05-08 08:52:35.215484+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-05-08 09:06:20.215484+01:00,2026-05-08 09:30:19.215484+01:00
+Thomas Bell,thomas.bell@company.co.uk,2025-10-30 09:42:29.789565+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2025-10-30 10:39:13.789565+00:00,2025-10-30 11:19:36.789565+00:00
+Thomas Bell,thomas.bell@company.co.uk,2025-02-04 08:07:07.122526+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,For approval,2025-02-04 08:08:47.122526+00:00,2025-02-04 08:37:21.122526+00:00
+Samuel Coleman,samuel.coleman@company.co.uk,2026-12-30 08:03:52.018133+00:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-12-30 08:50:08.018133+00:00,2026-12-30 09:18:02.018133+00:00
+Isaac Holmes,isaac.holmes@company.co.uk,2025-01-15 08:30:02.739079+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-15 09:21:04.739079+00:00,2025-01-15 10:20:29.739079+00:00
+Thomas Bell,thomas.bell@company.co.uk,2026-10-08 08:46:23.949940+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2026-10-08 09:32:10.949940+01:00,2026-10-08 10:11:00.949940+01:00
+Daisy Perry,daisy.perry@company.co.uk,2025-06-26 09:19:33.742545+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-06-26 09:27:40.742545+01:00,2025-06-26 09:40:15.742545+01:00
+Freya Bailey,freya.bailey@company.co.uk,2025-05-29 09:57:18.473573+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-29 10:09:14.473573+01:00,2025-05-29 10:40:47.473573+01:00
+Ella Brooks,ella.brooks@company.co.uk,2026-11-19 09:57:29.164023+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-19 10:53:13.164023+00:00,2026-11-19 11:47:12.164023+00:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-08-29 08:44:44.827920+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,Please see attached for your approval,2025-08-29 09:29:34.827920+01:00,2025-08-29 09:45:41.827920+01:00
+Poppy Russell,poppy.russell@company.co.uk,2026-06-30 09:37:46.640335+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-30 10:31:57.640335+01:00,2026-06-30 10:48:54.640335+01:00
+Oscar Ward,oscar.ward@company.co.uk,2025-10-21 08:58:34.664125+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2025-10-21 09:50:25.664125+01:00,2025-10-21 10:00:57.664125+01:00
+Alice Powell,alice.powell@company.co.uk,2025-04-22 10:19:38.463469+01:00,Harry Turner,harry.turner@company.co.uk,,,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-22 10:39:42.463469+01:00,2025-04-22 10:50:29.463469+01:00
+Emily Wood,emily.wood@company.co.uk,2026-02-26 09:50:34.122101+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-26 10:19:34.122101+00:00,2026-02-26 10:39:57.122101+00:00
+Emily Wood,emily.wood@company.co.uk,2025-04-02 09:30:11.256991+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2025-04-02 09:55:04.256991+01:00,2025-04-02 10:30:04.256991+01:00
+Sophie Price,sophie.price@company.co.uk,2025-08-07 09:34:36.973506+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2025-08-07 09:50:19.973506+01:00,2025-08-07 10:19:40.973506+01:00
+Chloe Carter,chloe.carter@company.co.uk,2025-10-16 08:26:26.780197+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-10-16 09:09:51.780197+01:00,2025-10-16 09:46:53.780197+01:00
+Oscar Ward,oscar.ward@company.co.uk,2026-03-02 10:46:41.303043+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-02 11:45:18.303043+00:00,2026-03-02 12:20:47.303043+00:00
+James Cook,james.cook@company.co.uk,2025-06-17 08:13:30.476223+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,Please see attached for your approval,2025-06-17 08:25:31.476223+01:00,2025-06-17 08:56:18.476223+01:00
+Theo Jameson,theo.jameson@company.co.uk,2026-04-23 08:25:57.536049+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2026-04-23 09:06:59.536049+01:00,2026-04-23 09:57:30.536049+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-05-06 08:27:15.697390+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-05-06 08:44:18.697390+01:00,2025-05-06 09:14:26.697390+01:00
+Alice Powell,alice.powell@company.co.uk,2026-06-05 08:57:04.537675+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-06-05 09:55:10.537675+01:00,2026-06-05 10:29:18.537675+01:00
+Oscar Ward,oscar.ward@company.co.uk,2026-12-08 08:03:22.293617+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-08 08:27:21.293617+00:00,2026-12-08 09:22:35.293617+00:00
+Noah Edwards,noah.edwards@company.co.uk,2026-05-25 08:38:14.512239+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2026-05-25 09:37:08.512239+01:00,2026-05-25 10:14:24.512239+01:00
+Mia Collins,mia.collins@company.co.uk,2026-09-29 09:44:36.089138+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,For approval,2026-09-29 10:02:07.089138+01:00,2026-09-29 10:40:48.089138+01:00
+Adam Dixon,adam.dixon@company.co.uk,2025-05-09 08:51:04.029469+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2025-05-09 09:41:30.029469+01:00,2025-05-09 10:39:28.029469+01:00
+Max Graham,max.graham@company.co.uk,2026-03-05 09:35:48.328444+00:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-05 10:06:55.328444+00:00,2026-03-05 10:38:38.328444+00:00
+Noah Edwards,noah.edwards@company.co.uk,2025-07-23 08:47:44.606979+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2025-07-23 09:12:33.606979+01:00,2025-07-23 09:23:36.606979+01:00
+Max Graham,max.graham@company.co.uk,2025-02-25 09:34:00.059857+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-02-25 10:19:05.059857+00:00,2025-02-25 10:41:35.059857+00:00
+Molly Warren,molly.warren@company.co.uk,2025-12-31 09:17:47.770807+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-12-31 09:42:58.770807+00:00,2025-12-31 09:53:52.770807+00:00
+Zoe Stevens,zoe.stevens@company.co.uk,2025-05-12 08:39:23.084695+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,For approval,2025-05-12 09:38:45.084695+01:00,2025-05-12 09:58:10.084695+01:00
+Noah Edwards,noah.edwards@company.co.uk,2025-07-07 09:50:12.982518+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2025-07-07 10:28:42.982518+01:00,2025-07-07 11:13:57.982518+01:00
+Poppy Russell,poppy.russell@company.co.uk,2026-07-15 08:28:35.631264+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,Please see attached for your approval,2026-07-15 08:35:36.631264+01:00,2026-07-15 09:09:26.631264+01:00
+Adam Dixon,adam.dixon@company.co.uk,2025-02-27 09:26:45.931183+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2025-02-27 10:01:41.931183+00:00,2025-02-27 10:25:08.931183+00:00
+Millie Henderson,millie.henderson@company.co.uk,2026-06-16 09:44:57.138076+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-16 10:17:10.138076+01:00,2026-06-16 11:12:07.138076+01:00
+Ava Hughes,ava.hughes@company.co.uk,2026-01-20 08:45:08.427235+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2026-01-20 09:02:29.427235+00:00,2026-01-20 09:34:39.427235+00:00
+William Phillips,william.phillips@company.co.uk,2026-08-10 09:00:41.257338+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-10 09:47:03.257338+01:00,2026-08-10 10:06:09.257338+01:00
+Phoebe Murray,phoebe.murray@company.co.uk,2026-04-09 08:42:17.562074+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,For approval,2026-04-09 08:43:35.562074+01:00,2026-04-09 09:06:28.562074+01:00
+Ella Brooks,ella.brooks@company.co.uk,2025-03-03 09:37:05.749182+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-03-03 10:10:31.749182+00:00,2025-03-03 10:48:49.749182+00:00
+Emily Wood,emily.wood@company.co.uk,2026-06-23 08:46:45.046942+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-23 09:25:25.046942+01:00,2026-06-23 10:24:12.046942+01:00
+Lily Richardson,lily.richardson@company.co.uk,2025-04-24 09:57:07.875626+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-24 10:18:07.875626+01:00,2025-04-24 10:19:42.875626+01:00
+Sophie Price,sophie.price@company.co.uk,2026-11-12 09:57:51.295611+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-11-12 10:34:51.295611+00:00,2026-11-12 10:53:12.295611+00:00
+Ruby Murphy,ruby.murphy@company.co.uk,2026-01-23 09:19:13.383771+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-01-23 09:33:15.383771+00:00,2026-01-23 10:32:31.383771+00:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-09-08 09:02:09.274287+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2026-09-08 09:47:31.274287+01:00,2026-09-08 10:41:37.274287+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2025-01-10 09:43:00.630074+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,Please see attached for your approval,2025-01-10 10:22:04.630074+00:00,2025-01-10 10:47:28.630074+00:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-12-09 08:10:49.772378+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2025-12-09 08:59:26.772378+00:00,2025-12-09 09:49:43.772378+00:00
+Lucy Webb,lucy.webb@company.co.uk,2026-02-24 08:55:22.130795+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,Please see attached for your approval,2026-02-24 09:03:09.130795+00:00,2026-02-24 09:56:25.130795+00:00
+Lucy Webb,lucy.webb@company.co.uk,2026-07-13 08:59:41.636311+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-13 09:32:43.636311+01:00,2026-07-13 09:49:43.636311+01:00
+Theo Jameson,theo.jameson@company.co.uk,2026-09-18 09:25:36.370890+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2026-09-18 09:46:20.370890+01:00,2026-09-18 09:51:17.370890+01:00
+Ethan Long,ethan.long@company.co.uk,2025-09-23 08:31:42.638513+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,Please see attached for your approval,2025-09-23 09:21:55.638513+01:00,2025-09-23 09:41:15.638513+01:00
+Emily Wood,emily.wood@company.co.uk,2026-03-25 09:37:08.245428+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-03-25 10:05:49.245428+00:00,2026-03-25 10:38:50.245428+00:00
+Mia Collins,mia.collins@company.co.uk,2025-12-30 09:17:17.783117+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,For approval,2025-12-30 09:37:57.783117+00:00,2025-12-30 10:25:15.783117+00:00
+Poppy Russell,poppy.russell@company.co.uk,2026-05-19 08:05:13.143839+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-05-19 08:23:00.143839+01:00,2026-05-19 08:55:32.143839+01:00
+Leo Reed,leo.reed@company.co.uk,2026-01-14 08:19:27.836806+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-01-14 08:23:38.836806+00:00,2026-01-14 08:54:41.836806+00:00
+Grace Morgan,grace.morgan@company.co.uk,2026-08-05 09:21:28.722501+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-08-05 09:29:45.722501+01:00,2026-08-05 09:38:11.722501+01:00
+Evie Gray,evie.gray@company.co.uk,2025-10-31 09:55:14.833877+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-10-31 10:22:04.833877+00:00,2025-10-31 10:39:37.833877+00:00
+Noah Edwards,noah.edwards@company.co.uk,2025-06-12 08:06:29.987738+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-12 08:57:12.987738+01:00,2025-06-12 09:51:19.987738+01:00
+Theo Jameson,theo.jameson@company.co.uk,2025-02-26 08:18:26.398852+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-02-26 08:38:51.398852+00:00,2025-02-26 08:55:03.398852+00:00
+Ethan Long,ethan.long@company.co.uk,2026-02-23 08:43:13.133664+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,Please see attached for your approval,2026-02-23 08:51:05.133664+00:00,2026-02-23 09:11:41.133664+00:00
+Daniel Fisher,daniel.fisher@company.co.uk,2025-08-26 09:45:46.590214+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,Please see attached for your approval,2025-08-26 10:05:50.590214+01:00,2025-08-26 10:21:13.590214+01:00
+Ella Brooks,ella.brooks@company.co.uk,2025-04-03 08:14:18.393611+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-03 08:18:47.393611+01:00,2025-04-03 08:23:54.393611+01:00
+Chloe Carter,chloe.carter@company.co.uk,2026-03-16 08:29:30.926609+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-16 09:28:09.926609+00:00,2026-03-16 09:35:29.926609+00:00
+Ella Brooks,ella.brooks@company.co.uk,2025-05-08 08:46:31.349902+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-08 08:49:19.349902+01:00,2025-05-08 08:58:10.349902+01:00
+Alice Powell,alice.powell@company.co.uk,2025-04-14 08:43:31.291936+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,For approval,2025-04-14 09:37:52.291936+01:00,2025-04-14 10:01:28.291936+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2026-02-18 09:23:36.745753+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,For approval,2026-02-18 10:20:33.745753+00:00,2026-02-18 10:24:29.745753+00:00
+Evie Gray,evie.gray@company.co.uk,2025-03-05 08:54:25.725405+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2025-03-05 09:24:46.725405+00:00,2025-03-05 10:10:40.725405+00:00
+Zoe Stevens,zoe.stevens@company.co.uk,2026-01-09 08:24:25.485823+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2026-01-09 08:45:50.485823+00:00,2026-01-09 09:26:18.485823+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2025-07-25 08:54:31.682684+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2025-07-25 09:35:35.682684+01:00,2025-07-25 09:59:25.682684+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2025-10-27 09:32:50.357519+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,Please see attached for your approval,2025-10-27 10:16:54.357519+00:00,2025-10-27 11:14:49.357519+00:00
+Jack Parker,jack.parker@company.co.uk,2025-05-16 08:30:04.835289+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-16 09:14:14.835289+01:00,2025-05-16 09:58:21.835289+01:00
+Florence Barnes,florence.barnes@company.co.uk,2026-05-26 09:56:39.946395+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-05-26 10:22:45.946395+01:00,2026-05-26 10:28:56.946395+01:00
+Leo Reed,leo.reed@company.co.uk,2025-07-10 08:27:56.094727+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,For approval,2025-07-10 08:45:57.094727+01:00,2025-07-10 08:49:24.094727+01:00
+Lucy Webb,lucy.webb@company.co.uk,2025-07-09 08:27:03.339814+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-09 08:39:44.339814+01:00,2025-07-09 08:44:33.339814+01:00
+Jack Parker,jack.parker@company.co.uk,2025-07-29 09:02:39.293101+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-07-29 09:23:11.293101+01:00,2025-07-29 10:08:31.293101+01:00
+Theo Jameson,theo.jameson@company.co.uk,2025-11-20 09:01:13.980700+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,Please see attached for your approval,2025-11-20 09:17:39.980700+00:00,2025-11-20 09:31:21.980700+00:00
+Phoebe Murray,phoebe.murray@company.co.uk,2025-01-07 09:29:28.231895+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-07 09:57:43.231895+00:00,2025-01-07 10:47:25.231895+00:00
+Jacob Butler,jacob.butler@company.co.uk,2026-07-20 08:57:21.725608+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2026-07-20 09:06:21.725608+01:00,2026-07-20 09:40:19.725608+01:00
+Daisy Perry,daisy.perry@company.co.uk,2026-09-24 09:03:01.244496+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2026-09-24 09:31:00.244496+01:00,2026-09-24 09:48:06.244496+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-12-21 09:53:44.816232+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2026-12-21 10:02:18.816232+00:00,2026-12-21 10:12:53.816232+00:00
+Florence Barnes,florence.barnes@company.co.uk,2026-01-08 08:32:08.369356+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-08 09:20:06.369356+00:00,2026-01-08 10:15:30.369356+00:00
+Emily Wood,emily.wood@company.co.uk,2026-08-18 09:40:21.848259+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2026-08-18 10:15:19.848259+01:00,2026-08-18 11:10:30.848259+01:00
+Lily Richardson,lily.richardson@company.co.uk,2025-12-17 08:56:52.118507+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,For approval,2025-12-17 09:35:24.118507+00:00,2025-12-17 09:42:05.118507+00:00
+Leo Reed,leo.reed@company.co.uk,2025-12-23 09:44:12.901447+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-12-23 10:31:16.901447+00:00,2025-12-23 11:03:25.901447+00:00
+James Cook,james.cook@company.co.uk,2025-03-12 09:49:38.181190+00:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-03-12 10:17:49.181190+00:00,2025-03-12 11:10:46.181190+00:00
+Evie Gray,evie.gray@company.co.uk,2025-08-19 08:31:40.492419+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-08-19 09:07:38.492419+01:00,2025-08-19 09:53:49.492419+01:00
+Molly Warren,molly.warren@company.co.uk,2026-10-20 09:07:56.662238+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,For approval,2026-10-20 09:32:46.662238+01:00,2026-10-20 10:14:10.662238+01:00
+James Cook,james.cook@company.co.uk,2025-12-15 10:53:57.557329+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,For approval,2025-12-15 10:59:16.557329+00:00,2025-12-15 11:32:45.557329+00:00
+Lucas Howard,lucas.howard@company.co.uk,2025-10-03 09:24:25.652582+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-10-03 09:52:06.652582+01:00,2025-10-03 09:58:35.652582+01:00
+Evie Gray,evie.gray@company.co.uk,2026-12-07 09:49:26.326196+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,For approval,2026-12-07 10:40:05.326196+00:00,2026-12-07 10:41:03.326196+00:00
+Oscar Ward,oscar.ward@company.co.uk,2025-12-18 09:23:54.706796+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,For approval,2025-12-18 09:38:49.706796+00:00,2025-12-18 10:38:20.706796+00:00
+Millie Henderson,millie.henderson@company.co.uk,2025-11-11 08:09:21.715854+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,For approval,2025-11-11 09:03:44.715854+00:00,2025-11-11 09:42:12.715854+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-12-02 08:55:50.237842+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,Please see attached for your approval,2026-12-02 09:38:25.237842+00:00,2026-12-02 10:03:17.237842+00:00
+Daniel Fisher,daniel.fisher@company.co.uk,2026-01-22 09:04:01.983401+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2026-01-22 09:07:45.983401+00:00,2026-01-22 09:57:03.983401+00:00
+Max Graham,max.graham@company.co.uk,2025-06-13 09:08:52.091615+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2025-06-13 09:41:20.091615+01:00,2025-06-13 10:06:10.091615+01:00
+Adam Dixon,adam.dixon@company.co.uk,2025-07-22 08:31:22.054680+01:00,Leo Reed,leo.reed@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-22 09:27:04.054680+01:00,2025-07-22 09:43:05.054680+01:00
+Theo Jameson,theo.jameson@company.co.uk,2026-05-07 08:23:10.112556+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-05-07 09:05:03.112556+01:00,2026-05-07 09:26:26.112556+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2025-11-05 08:20:11.653133+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,For approval,2025-11-05 08:20:20.653133+00:00,2025-11-05 08:42:27.653133+00:00
+Theo Jameson,theo.jameson@company.co.uk,2026-05-11 09:04:39.118236+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,Please see attached for your approval,2026-05-11 09:05:49.118236+01:00,2026-05-11 09:38:18.118236+01:00
+Mia Collins,mia.collins@company.co.uk,2025-09-18 08:08:36.518721+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,For approval,2025-09-18 08:23:05.518721+01:00,2025-09-18 08:33:27.518721+01:00
+Arthur Cooper,arthur.cooper@company.co.uk,2025-07-17 08:54:09.758948+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-07-17 09:04:33.758948+01:00,2025-07-17 09:52:07.758948+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2026-08-13 08:14:20.188134+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-13 08:29:09.188134+01:00,2026-08-13 08:37:34.188134+01:00
+Samuel Coleman,samuel.coleman@company.co.uk,2026-09-11 09:06:27.221132+01:00,Adam Dixon,adam.dixon@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,Please see attached for your approval,2026-09-11 09:11:11.221132+01:00,2026-09-11 09:57:21.221132+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-01-29 09:14:45.118615+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2026-01-29 09:27:13.118615+00:00,2026-01-29 10:06:31.118615+00:00
+Mia Collins,mia.collins@company.co.uk,2025-03-20 08:19:53.689063+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,Please see attached for your approval,2025-03-20 08:55:07.689063+00:00,2025-03-20 09:54:29.689063+00:00
+Jacob Butler,jacob.butler@company.co.uk,2025-02-03 09:24:09.139389+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Please Approve,Please see attached for your approval,2025-02-03 09:27:24.139389+00:00,2025-02-03 10:08:12.139389+00:00
+Adam Dixon,adam.dixon@company.co.uk,2026-12-31 08:25:15.549890+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-31 09:11:22.549890+00:00,2026-12-31 09:51:22.549890+00:00
+Henry Watson,henry.watson@company.co.uk,2026-01-27 09:10:03.790259+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-27 10:03:48.790259+00:00,2026-01-27 10:09:46.790259+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-09-09 08:43:03.316286+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-09-09 08:55:23.316286+01:00,2026-09-09 09:14:54.316286+01:00
+Florence Barnes,florence.barnes@company.co.uk,2026-05-20 08:24:01.909215+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,Please see attached for your approval,2026-05-20 08:34:24.909215+01:00,2026-05-20 09:19:38.909215+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2026-11-06 09:27:20.951147+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,Please see attached for your approval,2026-11-06 10:22:26.951147+00:00,2026-11-06 10:40:06.951147+00:00
+Jessica Hart,jessica.hart@company.co.uk,2025-01-16 09:21:46.754947+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2025-01-16 09:28:47.754947+00:00,2025-01-16 09:49:07.754947+00:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-10-30 09:28:57.686458+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,For approval,2026-10-30 09:52:01.686458+00:00,2026-10-30 10:37:10.686458+00:00
+Chloe Carter,chloe.carter@company.co.uk,2026-03-30 09:46:01.957753+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-03-30 10:35:56.957753+01:00,2026-03-30 10:55:12.957753+01:00
+Lily Richardson,lily.richardson@company.co.uk,2026-10-21 09:51:35.018396+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,For approval,2026-10-21 10:47:06.018396+01:00,2026-10-21 11:36:19.018396+01:00
+Ella Brooks,ella.brooks@company.co.uk,2025-05-13 09:35:29.585457+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-05-13 09:51:45.585457+01:00,2025-05-13 09:53:06.585457+01:00
+Lily Richardson,lily.richardson@company.co.uk,2025-11-28 08:18:23.317341+00:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-28 08:30:14.317341+00:00,2025-11-28 08:37:47.317341+00:00
+Henry Watson,henry.watson@company.co.uk,2026-03-31 11:05:50.956333+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-31 11:12:27.956333+01:00,2026-03-31 12:09:20.956333+01:00
+Ethan Long,ethan.long@company.co.uk,2026-12-03 09:50:19.349190+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-12-03 10:34:27.349190+00:00,2026-12-03 10:35:13.349190+00:00
+Alice Powell,alice.powell@company.co.uk,2025-03-19 09:09:49.564763+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-03-19 10:05:29.564763+00:00,2025-03-19 10:54:55.564763+00:00
+Arthur Cooper,arthur.cooper@company.co.uk,2026-08-17 09:05:51.821994+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-17 09:55:25.821994+01:00,2026-08-17 10:24:44.821994+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-01-09 08:15:57.337272+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-01-09 08:32:34.337272+00:00,2025-01-09 08:43:15.337272+00:00
+Millie Henderson,millie.henderson@company.co.uk,2026-10-06 09:43:52.768299+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,For approval,2026-10-06 09:44:01.768299+01:00,2026-10-06 09:58:28.768299+01:00
+Daniel Fisher,daniel.fisher@company.co.uk,2025-11-14 09:03:36.886209+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-11-14 09:40:30.886209+00:00,2025-11-14 10:26:58.886209+00:00
+Alice Powell,alice.powell@company.co.uk,2025-10-23 09:35:44.962124+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-10-23 10:14:21.962124+01:00,2025-10-23 11:07:00.962124+01:00
+Sophie Price,sophie.price@company.co.uk,2026-11-10 08:58:50.183901+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,Please see attached for your approval,2026-11-10 09:13:52.183901+00:00,2026-11-10 10:02:09.183901+00:00
+Evie Gray,evie.gray@company.co.uk,2026-06-11 08:28:18.902267+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,Please see attached for your approval,2026-06-11 08:39:45.902267+01:00,2026-06-11 09:08:19.902267+01:00
+Isaac Holmes,isaac.holmes@company.co.uk,2025-07-15 08:23:01.901530+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-07-15 09:14:00.901530+01:00,2025-07-15 09:23:29.901530+01:00
+Evie Gray,evie.gray@company.co.uk,2026-04-06 09:51:40.526018+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-06 10:40:26.526018+01:00,2026-04-06 10:42:42.526018+01:00
+Ryan Fox,ryan.fox@company.co.uk,2026-10-14 09:46:45.824040+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2026-10-14 09:59:49.824040+01:00,2026-10-14 10:42:22.824040+01:00
+Max Graham,max.graham@company.co.uk,2025-12-01 08:35:15.040943+00:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-01 08:50:55.040943+00:00,2025-12-01 08:51:03.040943+00:00
+Ruby Murphy,ruby.murphy@company.co.uk,2025-06-11 08:07:28.610523+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,For your approval,Please see attached for your approval,2025-06-11 08:31:42.610523+01:00,2025-06-11 09:20:24.610523+01:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-06-25 09:13:17.375918+01:00,George Foster,george.foster@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-06-25 09:43:44.375918+01:00,2025-06-25 10:26:56.375918+01:00
+James Cook,james.cook@company.co.uk,2026-03-10 08:38:00.758623+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,For approval,2026-03-10 09:21:19.758623+00:00,2026-03-10 10:12:26.758623+00:00
+Sophie Price,sophie.price@company.co.uk,2025-03-24 09:16:41.656645+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-03-24 09:20:27.656645+00:00,2025-03-24 09:54:11.656645+00:00
+Freya Bailey,freya.bailey@company.co.uk,2025-01-23 09:25:55.622181+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2025-01-23 10:14:34.622181+00:00,2025-01-23 10:58:28.622181+00:00
+Jack Parker,jack.parker@company.co.uk,2025-06-09 08:23:29.073178+01:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,Please see attached for your approval,2025-06-09 09:22:17.073178+01:00,2025-06-09 10:04:03.073178+01:00
+Sophie Price,sophie.price@company.co.uk,2025-11-24 09:32:08.931583+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2025-11-24 09:46:32.931583+00:00,2025-11-24 10:19:51.931583+00:00
+Alice Powell,alice.powell@company.co.uk,2026-02-20 08:40:32.990062+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,For approval,2026-02-20 09:07:15.990062+00:00,2026-02-20 09:57:38.990062+00:00
+Millie Henderson,millie.henderson@company.co.uk,2025-01-14 09:43:18.088810+00:00,Zoe Stevens,zoe.stevens@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2025-01-14 10:22:15.088810+00:00,2025-01-14 11:13:43.088810+00:00
+Evie Gray,evie.gray@company.co.uk,2025-09-01 09:33:55.137069+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2025-09-01 10:18:31.137069+01:00,2025-09-01 11:01:28.137069+01:00
+Ava Hughes,ava.hughes@company.co.uk,2026-02-05 10:28:29.388209+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-02-05 10:41:41.388209+00:00,2026-02-05 11:08:00.388209+00:00
+Daisy Perry,daisy.perry@company.co.uk,2025-10-17 09:46:32.687437+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,For approval,2025-10-17 10:40:38.687437+01:00,2025-10-17 11:20:14.687437+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-08-28 08:45:47.966627+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-28 09:05:58.966627+01:00,2026-08-28 09:11:34.966627+01:00
+Daisy Perry,daisy.perry@company.co.uk,2025-06-27 08:41:35.551558+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2025-06-27 09:35:45.551558+01:00,2025-06-27 09:39:56.551558+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-05-28 08:17:07.975691+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,Please see attached for your approval,2026-05-28 09:10:23.975691+01:00,2026-05-28 10:06:30.975691+01:00
+Mia Collins,mia.collins@company.co.uk,2025-12-22 08:58:47.858212+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-22 09:20:46.858212+00:00,2025-12-22 09:42:46.858212+00:00
+Grace Morgan,grace.morgan@company.co.uk,2026-01-05 09:05:57.609385+00:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,Please see attached for your approval,2026-01-05 09:06:09.609385+00:00,2026-01-05 09:12:17.609385+00:00
+Benjamin Sullivan,benjamin.sullivan@company.co.uk,2025-09-19 09:37:55.196396+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-09-19 10:13:32.196396+01:00,2025-09-19 10:44:52.196396+01:00
+Theo Jameson,theo.jameson@company.co.uk,2026-09-04 08:12:50.133533+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,For approval,2026-09-04 09:12:01.133533+01:00,2026-09-04 09:52:02.133533+01:00
+Freya Bailey,freya.bailey@company.co.uk,2025-02-24 09:06:10.743788+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2025-02-24 09:24:46.743788+00:00,2025-02-24 10:00:22.743788+00:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-10-07 09:52:02.736618+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Approval required,For approval,2025-10-07 10:32:08.736618+01:00,2025-10-07 11:08:28.736618+01:00
+Thomas Bell,thomas.bell@company.co.uk,2026-10-27 09:41:54.494676+00:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,For approval,2026-10-27 10:09:49.494676+00:00,2026-10-27 10:32:21.494676+00:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-02-09 09:16:20.031317+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,Please see attached for your approval,2026-02-09 09:25:46.031317+00:00,2026-02-09 10:23:31.031317+00:00
+Freya Bailey,freya.bailey@company.co.uk,2025-05-14 09:52:20.829229+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,For approval,2025-05-14 10:24:03.829229+01:00,2025-05-14 10:37:38.829229+01:00
+Alice Powell,alice.powell@company.co.uk,2025-01-28 09:47:09.866741+00:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-01-28 10:11:46.866741+00:00,2025-01-28 11:11:18.866741+00:00
+Ava Hughes,ava.hughes@company.co.uk,2026-08-25 08:53:21.111917+01:00,Harry Turner,harry.turner@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,For approval,2026-08-25 09:23:33.111917+01:00,2026-08-25 10:15:05.111917+01:00
+Jack Parker,jack.parker@company.co.uk,2026-04-01 08:03:34.259635+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-01 08:35:44.259635+01:00,2026-04-01 09:26:10.259635+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2026-03-06 08:53:59.802273+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-06 09:10:57.802273+00:00,2026-03-06 09:38:17.802273+00:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-04-14 08:44:51.582478+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,Please see attached for your approval,2026-04-14 08:58:06.582478+01:00,2026-04-14 09:09:07.582478+01:00
+Abigail Spencer,abigail.spencer@company.co.uk,2026-02-11 09:59:40.655571+00:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-02-11 10:47:13.655571+00:00,2026-02-11 11:23:45.655571+00:00
+Poppy Russell,poppy.russell@company.co.uk,2025-06-20 09:27:42.896648+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-06-20 10:06:36.896648+01:00,2025-06-20 10:50:49.896648+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-07-27 09:22:11.346011+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,For approval,2026-07-27 09:30:58.346011+01:00,2026-07-27 10:05:42.346011+01:00
+Max Graham,max.graham@company.co.uk,2026-06-10 08:05:39.238474+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Request to approve Daily Blotter,Please see attached for your approval,2026-06-10 08:37:53.238474+01:00,2026-06-10 08:53:06.238474+01:00
+Leo Reed,leo.reed@company.co.uk,2026-09-30 08:32:27.732278+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2026-09-30 09:08:14.732278+01:00,2026-09-30 09:43:06.732278+01:00
+Jacob Butler,jacob.butler@company.co.uk,2026-07-01 09:50:12.666646+01:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,For approval,2026-07-01 10:27:35.666646+01:00,2026-07-01 11:22:21.666646+01:00
+Hannah Jenkins,hannah.jenkins@company.co.uk,2026-06-24 08:22:50.448665+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-24 08:49:31.448665+01:00,2026-06-24 09:35:15.448665+01:00
+Jack Parker,jack.parker@company.co.uk,2026-06-25 08:04:58.024675+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-06-25 08:19:55.024675+01:00,2026-06-25 09:17:21.024675+01:00
+Florence Barnes,florence.barnes@company.co.uk,2025-06-30 08:17:21.551090+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,Please see attached for your approval,2025-06-30 09:17:08.551090+01:00,2025-06-30 09:41:10.551090+01:00
+Ava Hughes,ava.hughes@company.co.uk,2026-01-19 09:24:35.335847+00:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-01-19 09:27:41.335847+00:00,2026-01-19 09:58:35.335847+00:00
+Poppy Russell,poppy.russell@company.co.uk,2025-02-12 08:40:14.201668+00:00,Harry Turner,harry.turner@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,Please see attached for your approval,2025-02-12 09:17:14.201668+00:00,2025-02-12 10:13:52.201668+00:00
+Theo Jameson,theo.jameson@company.co.uk,2026-10-28 09:03:17.770330+00:00,Daniel Fisher,daniel.fisher@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,Please see attached for your approval,2026-10-28 09:40:32.770330+00:00,2026-10-28 09:49:23.770330+00:00
+Ava Hughes,ava.hughes@company.co.uk,2025-05-07 08:50:43.280290+01:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,Daily Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-05-07 09:47:44.280290+01:00,2025-05-07 10:11:50.280290+01:00
+Zoe Stevens,zoe.stevens@company.co.uk,2026-06-17 08:12:39.514153+01:00,Oliver Bennett,oliver.bennett@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-06-17 08:54:06.514153+01:00,2026-06-17 09:29:22.514153+01:00
+Ryan Fox,ryan.fox@company.co.uk,2026-08-06 10:41:45.111878+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,Please see attached for your approval,2026-08-06 10:53:22.111878+01:00,2026-08-06 11:21:08.111878+01:00
+Lucas Howard,lucas.howard@company.co.uk,2025-05-21 08:52:39.315512+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,Please see attached for your approval,2025-05-21 09:11:22.315512+01:00,2025-05-21 09:32:18.315512+01:00
+Ella Brooks,ella.brooks@company.co.uk,2026-03-09 09:25:53.364738+00:00,George Foster,george.foster@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-09 10:13:14.364738+00:00,2026-03-09 10:49:32.364738+00:00
+Leo Reed,leo.reed@company.co.uk,2026-11-04 08:38:20.947040+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,Please see attached for your approval,2026-11-04 09:20:10.947040+00:00,2026-11-04 09:57:31.947040+00:00
+Freya Bailey,freya.bailey@company.co.uk,2025-01-17 09:26:26.076156+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2025-01-17 09:59:46.076156+00:00,2025-01-17 10:06:23.076156+00:00
+Noah Edwards,noah.edwards@company.co.uk,2026-03-13 10:05:50.742034+00:00,Amelia Clarke,amelia.clarke@company.co.uk,George Foster,george.foster@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-03-13 10:30:40.742034+00:00,2026-03-13 10:41:49.742034+00:00
+Noah Edwards,noah.edwards@company.co.uk,2025-12-05 08:53:35.188594+00:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-12-05 08:54:57.188594+00:00,2025-12-05 09:11:11.188594+00:00
+Ella Brooks,ella.brooks@company.co.uk,2025-04-01 09:43:03.453572+01:00,Oscar Ward,oscar.ward@company.co.uk,Harry Turner,harry.turner@company.co.uk,For your approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-04-01 09:55:03.453572+01:00,2025-04-01 10:05:10.453572+01:00
+Daniel Fisher,daniel.fisher@company.co.uk,2026-10-12 09:58:54.564539+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Daily Blotter Approval,For approval,2026-10-12 10:13:17.564539+01:00,2026-10-12 11:01:15.564539+01:00
+Ava Hughes,ava.hughes@company.co.uk,2025-08-25 08:19:01.715850+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,For your approval,Please see attached for your approval,2025-08-25 08:44:25.715850+01:00,2025-08-25 09:15:21.715850+01:00
+James Cook,james.cook@company.co.uk,2026-05-21 08:43:33.134858+01:00,Harry Turner,harry.turner@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Approval required,Please see attached for your approval,2026-05-21 08:49:42.134858+01:00,2026-05-21 09:10:55.134858+01:00
+Daisy Perry,daisy.perry@company.co.uk,2025-03-31 10:41:40.920794+01:00,Isla Mitchell,isla.mitchell@company.co.uk,Harry Turner,harry.turner@company.co.uk,Blotter Approval,For approval,2025-03-31 11:40:28.920794+01:00,2025-03-31 11:43:41.920794+01:00
+Adam Dixon,adam.dixon@company.co.uk,2025-09-05 08:49:17.149546+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Approval required,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-09-05 09:03:48.149546+01:00,2025-09-05 09:24:55.149546+01:00
+Charlie Kelly,charlie.kelly@company.co.uk,2026-04-02 09:36:37.657182+01:00,George Foster,george.foster@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-02 10:09:34.657182+01:00,2026-04-02 10:42:04.657182+01:00
+Ruby Murphy,ruby.murphy@company.co.uk,2025-03-26 09:17:38.589552+00:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,For your approval,Please see attached for your approval,2025-03-26 10:06:48.589552+00:00,2025-03-26 10:35:23.589552+00:00
+Evie Gray,evie.gray@company.co.uk,2026-08-11 08:56:30.866008+01:00,Amelia Clarke,amelia.clarke@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Daily Blotter Approval,For approval,2026-08-11 09:20:22.866008+01:00,2026-08-11 09:40:53.866008+01:00
+Nathan Palmer,nathan.palmer@company.co.uk,2025-03-28 09:05:58.542271+00:00,Oliver Bennett,oliver.bennett@company.co.uk,Harry Turner,harry.turner@company.co.uk,Please Approve,For approval,2025-03-28 09:50:10.542271+00:00,2025-03-28 10:49:19.542271+00:00
+Isaac Holmes,isaac.holmes@company.co.uk,2025-10-13 09:33:40.510714+01:00,Isla Mitchell,isla.mitchell@company.co.uk,George Foster,george.foster@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2025-10-13 10:17:22.510714+01:00,2025-10-13 10:32:57.510714+01:00
+Lucas Howard,lucas.howard@company.co.uk,2026-07-31 08:38:54.604210+01:00,Oliver Bennett,oliver.bennett@company.co.uk,Amelia Clarke,amelia.clarke@company.co.uk,Request to approve Daily Blotter,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-07-31 09:25:19.604210+01:00,2026-07-31 10:00:44.604210+01:00
+Phoebe Murray,phoebe.murray@company.co.uk,2026-04-22 09:31:30.213032+01:00,Harry Turner,harry.turner@company.co.uk,Isla Mitchell,isla.mitchell@company.co.uk,Blotter Approval,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-04-22 10:31:23.213032+01:00,2026-04-22 10:39:07.213032+01:00
+Lily Richardson,lily.richardson@company.co.uk,2026-08-03 09:32:09.337249+01:00,George Foster,george.foster@company.co.uk,Oliver Bennett,oliver.bennett@company.co.uk,Please Approve,"Hi, 
+I've attached the Daily Blotter report for your approval. Please respond if you are happy with this version.
+Many thanks.",2026-08-03 10:15:44.337249+01:00,2026-08-03 11:05:49.337249+01:00
