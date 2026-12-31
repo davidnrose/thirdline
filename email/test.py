@@ -1,4 +1,4 @@
-from emails_2 import create_email_metadata
+from emails_2 import create_email_metadata, create_email_chain_dict
 import pandas as pd
 import numpy as np
 
@@ -12,5 +12,8 @@ end_date = '2026-12-31'
 users = pd.read_csv("users.csv")
 
 
-dates = create_email_metadata(start_date, end_date, users)
-print(dates)
+metadata = create_email_metadata(start_date, end_date, users)
+
+print(metadata.head())
+
+chains = create_email_chain_dict(metadata)

@@ -89,15 +89,74 @@ def create_email_metadata(start_date, end_date, users):
             user_approvers["email"],
         )
     )
-
     df["app1_email"] = [email_by_name[name] for name in app1_name]
     df["app2_email"] = [email_by_name[name] for name in app2_name]
 
+    # add the datetimes for the approval responses
+    df["app1_datetime"] = df["request_dates"] + pd.to_timedelta(np.random.randint(1, 3601, size=n), unit="s")
+    df["app2_datetime"] = df["app1_datetime"] + pd.to_timedelta(np.random.randint(1, 3601, size=n), unit="s")
+
+    df["app_subject"] = "Re: " + df["requestor_subject"]
+
+    app_body_lines = [
+         "Approved",
+         "I approve \nMany thanks",
+         "Consider this my approval \nKind regards"
+    ]
+
+    df["app1_body"] = np.random.choice(app_body_lines, n)
+    df["app2_body"] = np.random.choice(app_body_lines, n)
 
 
     return df
 
 
+def create_email_chain_dict(df):
+
+    chains = []
+
+    for idx, row in df.iterrows():
+
+        request = {
+               "From": row["requestor_name"],
+               "From email": row["requestor_email"],
+               "Sent": row["request_dates"],
+               "To": row["app1_name"] + " <" + row["app1_email"] + ">; " + row["app2_name"] + " <" + row["app2_email"] + ">", 
+               "Subject": row["requestor_subject"],
+               "Body": row["requestor_body"]
+        }
+
+        approval_1 = {
+                "From": row["app1_name"],
+                "From email": row["app1_email"],
+                "Sent": row["app1_datetime"],
+                "To": row["requestor_name"] + " <" + row["requestor_email"] + ">; " + row["app2_name"] + " <" + row["app2_email"] + ">",
+                "Subject": row["app_subject"],
+                "Body": row["app1_body"]
+        }
+
+        approval_2 = {
+            "From": row["app2_name"],
+            "From email": row["app2_email"],
+            "Sent": row["app2_datetime"],
+            "To": row["requestor_name"] + " <" + row["requestor_email"] + ">; " + row["app1_name"] + " <" + row["app1_email"] + ">",
+            "Subject": row["app_subject"],
+            "Body": row["app2_body"]
+        }
+
+        chain = {
+             0: request, 
+             1: approval_1,
+             2: approval_2
+        }
+
+        chains.append(chain)
+
+    return chains
+
+
+
+     
 
 
 
