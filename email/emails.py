@@ -52,15 +52,15 @@ def create_email_object(headers, body, single_approver=False):
     subject = f'Re: {headers["Subject"]}'
     msg = MapiMessage.create(subject, body, unicode_strings=True)
 
-    # set email properties
-    msg.set_property(PropertyId.SENDER_NAME, headers["To 2"])
-    msg.set_property(PropertyId.SENDER_EMAIL_ADDRESS, headers["To 2 Email"])
-    msg.set_property(PropertyId.MESSAGE_DELIVERY_TIME, headers["Approval 2 Date"])
-    msg.add_recipient(display_name=headers["From"], email_address=headers["From Email"])
-    if headers["To 2"] != "":
-        msg.add_recipient(display_name=headers["To 1"], email_address=headers["To 1 Email"])
-
-    if single_approver: 
+    if not single_approver: 
+        # set email properties
+        msg.set_property(PropertyId.SENDER_NAME, headers["To 2"])
+        msg.set_property(PropertyId.SENDER_EMAIL_ADDRESS, headers["To 2 Email"])
+        msg.set_property(PropertyId.MESSAGE_DELIVERY_TIME, headers["Approval 2 Date"])
+        msg.add_recipient(display_name=headers["From"], email_address=headers["From Email"])
+        if headers["To 2"] != "":
+            msg.add_recipient(display_name=headers["To 1"], email_address=headers["To 1 Email"])
+    else: 
         msg.set_property(PropertyId.SENDER_NAME, headers["To 1"])
         msg.set_property(PropertyId.SENDER_EMAIL_ADDRESS, headers["To 1 Email"])
         msg.set_property(PropertyId.MESSAGE_DELIVERY_TIME, headers["Approval 1 Date"])
@@ -74,6 +74,8 @@ def create_email_chain(headers):
 
     # create the body to append to the email chain, if second approver name is missing, then create shorter chain
     if headers["To 2"] == "":
+        print(headers["To 2"])
+        print(type(headers["To 2"]))
         request_email = create_request_email(headers)
         chain_body = f"I approve \nMany thanks\n \n{request_email}"
 
