@@ -5,7 +5,7 @@ import itertools
 from zoneinfo import ZoneInfo
 from datetime import timedelta, time
 from aspose.email_foss.msg import MapiMessage, PropertyId
-
+from extract_msg import recipient
 
 
 # felper fuction to generate all the weekdays, for which we then create the email metadata
@@ -160,6 +160,16 @@ def create_email_chain_dict(df):
     return chains
 
 
+
+
+
+
+
+
+
+## ----------------------------------------------------------------------------------- ##
+# functions to turn the dictionaries into message objects
+
 # create the text to insert into the body of emails
 def create_email_body(metadata):
 
@@ -201,8 +211,19 @@ def create_email_object(chain):
     main_msg_body = main_msg_metadata["Body"] + "\n\n" + chain_body
 
     msg = MapiMessage.create(main_msg_metadata["Subject"], main_msg_body, unicode_strings=True)
+    msg.set_property(PropertyId.SENDER_NAME, main_msg_metadata["From"])
+    msg.set_property(PropertyId.SENDER_EMAIL_ADDRESS, main_msg_metadata["From email"])
+    msg.set_property(PropertyId.MESSAGE_DELIVERY_TIME, main_msg_metadata["Sent"])
 
-    return chain_body
+    recipient_names = main_msg_metadata["To"].split("; ")
+    recipient_emails = main_msg_metadata["To email"].split("; ")
+    for n, e in zip(recipient_names, recipient_emails):
+        msg.add_recipient(display_name=n, email_address=e)
+
+    return msg
+
+
+# last function to iterate through dicts 
 
      
 
