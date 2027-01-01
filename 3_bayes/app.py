@@ -10,6 +10,10 @@ from src.beta import run_beta, plot_beta_curve
 st.set_page_config(layout="wide")
 
 
+# Overview material
+st.title("Modelling Sample Uncertainty with Bayes theorem")
+
+
 # MODELLING INPUTS 
 col1, col2 = st.columns(2)
 
@@ -179,6 +183,14 @@ def plot_beta_threshold(
 
     return fig
 
+prob_above = round(result["prob_above"], 5) * 100
+prob_above_str = f"{prob_above}%"
 
-fig = plot_beta_threshold(result, threshold)
-st.plotly_chart(fig)
+col_res_1, col_res_2 = st.columns([4, 1])
+
+with col_res_1: 
+    fig = plot_beta_threshold(result, threshold)
+    st.plotly_chart(fig)
+
+with col_res_2: 
+    st.metric(label="Probability of exceeding threshold", value=prob_above_str)
