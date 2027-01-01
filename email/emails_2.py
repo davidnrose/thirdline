@@ -1,8 +1,10 @@
 import pandas as pd
 import numpy as np
 import random
+import itertools
 from zoneinfo import ZoneInfo
 from datetime import timedelta, time
+from aspose.email_foss.msg import MapiMessage, PropertyId
 
 
 
@@ -121,7 +123,8 @@ def create_email_chain_dict(df):
                "From": row["requestor_name"],
                "From email": row["requestor_email"],
                "Sent": row["request_dates"],
-               "To": row["app1_name"] + " <" + row["app1_email"] + ">; " + row["app2_name"] + " <" + row["app2_email"] + ">", 
+               "To": row["app1_name"] + "; " + row["app2_name"], 
+               "To email": row["app1_email"] + "; " + row["app2_email"],
                "Subject": row["requestor_subject"],
                "Body": row["requestor_body"]
         }
@@ -130,7 +133,8 @@ def create_email_chain_dict(df):
                 "From": row["app1_name"],
                 "From email": row["app1_email"],
                 "Sent": row["app1_datetime"],
-                "To": row["requestor_name"] + " <" + row["requestor_email"] + ">; " + row["app2_name"] + " <" + row["app2_email"] + ">",
+                "To": row["requestor_name"] + "; " + row["app2_name"],
+                "To email": row["requestor_email"] + "; " + row["app2_email"],
                 "Subject": row["app_subject"],
                 "Body": row["app1_body"]
         }
@@ -139,7 +143,8 @@ def create_email_chain_dict(df):
             "From": row["app2_name"],
             "From email": row["app2_email"],
             "Sent": row["app2_datetime"],
-            "To": row["requestor_name"] + " <" + row["requestor_email"] + ">; " + row["app1_name"] + " <" + row["app1_email"] + ">",
+            "To": row["requestor_name"] + "; " + row["app1_name"],
+            "To email": row["requestor_email"] + "; " + row["app1_email"],
             "Subject": row["app_subject"],
             "Body": row["app2_body"]
         }
@@ -155,6 +160,49 @@ def create_email_chain_dict(df):
     return chains
 
 
+# create the text to insert into the body of emails
+def create_email_body(metadata):
+
+    # split to email address
+    to_names = metadata["To"].split("; ")
+    to_emails = metadata["To"].split("; ")
+    to = ""
+    for n, e in zip(to_names, to_emails):
+        to += n + " <" + e + ">; "
+    to = to[:-2]
+
+
+    body = f'''Sender: {metadata["From"]} <{metadata["From email"]}>
+Sent on: {metadata["Sent"]}
+To: {to}
+Subject: {metadata["Subject"]}
+
+{metadata["Body"]}
+'''
+    return body
+     
+
+
+def create_email_object(chain):
+
+    chain_rev = dict(sorted(chain.items(), key=lambda item: item[0], reverse=True))
+
+    chain_body = []
+
+    keys = list(chain_rev.keys())
+
+    for key in keys[1:]:
+        email = chain[key]
+        chain_body.append(create_email_body(email))
+    chain_body = "\n\n".join(chain_body)
+
+    main_msg_metadata  = chain_rev[keys[0]]
+
+    main_msg_body = main_msg_metadata["Body"] + "\n\n" + chain_body
+
+    msg = MapiMessage.create(main_msg_metadata["Subject"], main_msg_body, unicode_strings=True)
+
+    return chain_body
 
      
 
