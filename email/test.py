@@ -1,4 +1,9 @@
-from emails_2 import create_email_metadata, create_email_chain_dict, create_email_object
+from emails_2 import (
+    create_email_metadata,
+    create_email_chain_dict,
+    create_all_emails_from_chains,
+    delete_n_chains,
+)
 import pandas as pd
 import numpy as np
 
@@ -14,8 +19,8 @@ users = pd.read_csv("users.csv")
 # implement functions
 metadata = create_email_metadata(start_date, end_date, users)
 chains = create_email_chain_dict(metadata)
+print(delete_n_chains(chains, 5))
 
+# functions to insert the exceptions
 
-
-email_obj = create_email_object(chains[0])
-print(email_obj)
+create_all_emails_from_chains(chains)

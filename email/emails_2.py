@@ -1,11 +1,13 @@
 import pandas as pd
 import numpy as np
 import random
-import itertools
+from tqdm import tqdm
 from zoneinfo import ZoneInfo
 from datetime import timedelta, time
 from aspose.email_foss.msg import MapiMessage, PropertyId
-from extract_msg import recipient
+from pathlib import Path
+import shutil
+import os
 
 
 # felper fuction to generate all the weekdays, for which we then create the email metadata
@@ -161,6 +163,15 @@ def create_email_chain_dict(df):
 
 
 
+# sample from the chains and delete some of them
+def delete_n_chains(chains, n):
+    np.random.seed(1995)
+    idx = [i for i in range(len(chains))]
+    idx_to_delete = np.random.choice(idx, n)
+
+    return idx_to_delete
+
+
 
 
 
@@ -192,7 +203,7 @@ Subject: {metadata["Subject"]}
     return body
      
 
-
+# creates the email object
 def create_email_object(chain):
 
     chain_rev = dict(sorted(chain.items(), key=lambda item: item[0], reverse=True))
@@ -224,6 +235,34 @@ def create_email_object(chain):
 
 
 # last function to iterate through dicts 
+def create_all_emails_from_chains(chains):
+
+    # check if location for creating data already exists, avoid creating loads of emails
+    dirpath = Path("data")
+    if dirpath.exists() and dirpath.is_dir():
+        shutil.rmtree(dirpath)
+        os.mkdir(dirpath)
+    else:
+        os.mkdir(dirpath)
+
+
+    for chain in tqdm(chains):
+
+        # create the message object
+        msg = create_email_object(chain)
+
+        # create the filename
+        filename = str(msg.subject)
+
+        # check if the file already exists
+        saved_files = [file for file in os.listdir(dirpath)]
+        saved_files = [file for file in saved_files if file.startswith(filename.replace(":", ""))]
+        filenum = len(saved_files) + 1
+        filepath = f"{dirpath}/{filename} ({filenum}).msg"
+        filepath = filepath.replace(":", "")
+
+        # write out the msg file
+        msg.save(filepath)
 
      
 
